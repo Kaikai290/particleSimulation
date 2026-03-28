@@ -1,0 +1,36 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ",
+	"dir-cur-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ",
+	"dir-top-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build",
+	"dir-top-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\src",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glad\\include",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui\\backends",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glfw\\include",
+		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glm"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/CMakeFiles/HeightMapLayer.dir",
+	"sources" : 
+	{
+		"vendor/LZ/CMakeFiles/HeightMapLayer.dir/example/src/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/example/src/main.cpp"
+		}
+	}
+}

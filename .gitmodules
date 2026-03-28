@@ -1,0 +1,3 @@
+[submodule "vendor/LZ"]
+	path = vendor/LZ
+	url = https://github.com/Kaikai290/graphicloader.git

@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "vendor\\LZ\\CMakeFiles\\graphicloader.dir\\src\\event.cpp.obj",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

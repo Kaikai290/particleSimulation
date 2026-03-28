@@ -1,0 +1,37 @@
+ninja_dyndep_version = 1.0
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/application.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/window.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/log.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/camera.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/input.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/event.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/shader_manager.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/vao.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/vbo.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/ibo.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/texture_manager.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_demo.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_draw.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_tables.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_widgets.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/backends/imgui_impl_glfw.cpp.obj: dyndep
+
+build vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/backends/imgui_impl_opengl3.cpp.obj: dyndep
+
