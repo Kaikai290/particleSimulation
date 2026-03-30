@@ -131804,7 +131804,8 @@ void ShaderManager::LoadShadersFromFiles() {
     convertShaders(finishedShader, shader.second);
 
     workingShader.close();
-  } glad_glLinkProgram(ShaderProgram);
+  }
+  glad_glLinkProgram(ShaderProgram);
 
   GetShaderLog(ShaderProgram, 0x8B82);
 }
@@ -131818,9 +131819,9 @@ void ShaderManager::convertShaders(std::string &shaderString, GLint type) {
 
   const char *shaderPointer = shaderString.c_str();
   glad_glShaderSource(shader, 1, &shaderPointer, 
-# 68 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
+# 69 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
                                            __null
-# 68 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
+# 69 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
                                                );
   glad_glCompileShader(shader);
 
@@ -131844,9 +131845,9 @@ void ShaderManager::GetShaderLog(unsigned int Shader, GLint ShaderType) {
     glad_glGetProgramiv(Shader, 0x8B82, &success);
     if (!success) {
       glad_glGetProgramInfoLog(Shader, logLength, 
-# 90 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
+# 91 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
                                             __null
-# 90 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
+# 91 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
                                                 , log.data());
       std::cout << "ERROR::SHADER::LINKING::COMPILATION_FAILED\n"
                 << log.c_str() << std::endl;
@@ -131856,9 +131857,9 @@ void ShaderManager::GetShaderLog(unsigned int Shader, GLint ShaderType) {
     glad_glGetShaderiv(Shader, 0x8B81, &success);
     if (!success) {
       glad_glGetShaderInfoLog(Shader, logLength, 
-# 98 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
+# 99 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp" 3 4
                                            __null
-# 98 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
+# 99 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
                                                , log.data());
       std::cout << "ERROR::SHADER::" << ShaderType << "::COMPILATION_FAILED\n"
                 << log.c_str() << std::endl;

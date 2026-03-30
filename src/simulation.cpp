@@ -3,6 +3,10 @@
 #include "application.h"
 #include "camera.h"
 #include "event.h"
+#include "glm/ext/matrix_float4x4.hpp"
+#include "glm/ext/vector_float4.hpp"
+#include "glm/gtc/type_ptr.hpp"
+#include "renderer/shader_manager.h"
 #include "window.h"
 #include <memory>
 
@@ -10,20 +14,28 @@ static bool firstMove = true;
 static float senstivity = 0.1;
 
 Simulation::Simulation() {
- // planeSetup();
-  particleList.push_back(Particle());
-
-  particleList[0].makeSphere();
-  particleList[0].loadSphere();
+  planeSetup();
+  loadParticle();
+  genParticleData(PARTICLECOUNT);
 
   LZ::ScreenDim screen = LZ::Application::getApplication().getDimensions();
   mainCamera = std::make_shared<LZ::LazyCamera>(screen.width, screen.height);
   glm::mat4 projection = glm::perspective(
       glm::radians(90.0f), mainCamera->getAspectRatio(), 0.1f, 10000.0f);
   mainCamera->setProjection(projection);
+  mainCamera->move(0.0, 5.0, 5.0);
+
+  setUniforms();
 }
 
-Simulation::~Simulation() {}
+Simulation::~Simulation() {
+  shutdown();
+  shutdown_opengl();
+}
+
+void Simulation::shutdown() {
+  particle.reset();
+}
 
 void Simulation::event(LZ::Event &event) {
   switch (event.getEventType()) {
@@ -41,31 +53,26 @@ void Simulation::event(LZ::Event &event) {
 }
 
 void Simulation::update(float deltaTime) {
+  LZ::Log::printInfo(1/deltaTime);
   m_deltaTime = deltaTime;
   mainCamera->turn(-(float)xOffset, (float)yOffset);
   mainCamera->update();
   xOffset = 0;
   yOffset = 0;
+
+  particleSim();
 }
 
 void Simulation::render() {
   glDisable(GL_CULL_FACE);
   glClearColor(0.3f, 0.62f, 0.89f, 1.0f);
 
-  shader.useShader();
+  updateData();
 
-  glm::mat4 view = mainCamera->getView();
-  shader.setMat4("view", view);
+  renderPlane();
 
-  glm::mat4 model = glm::mat4(1.0f);
-  shader.setMat4("model", model);
-  shader.setMat4("projection",
-                 mainCamera->getProjection()); // needs to update if resized
-  glBindVertexArray(particleList[0].particleVAO);
-  glDrawArrays(GL_TRIANGLES, 0, particleList[0].getVerticesCount());
-  planeShader.useShader();
-  glBindVertexArray(planeVAO);
-  glDrawArrays(GL_TRIANGLES, 0, 18);
+  renderParticles();
+
 }
 
 void Simulation::processKey(LZ::KeyEvent &keyEvent) {
@@ -108,52 +115,57 @@ void Simulation::processMouseMove(LZ::MouseMoveEvent &mouseEvent) {
   m_lastY = mouseEvent.getYpos();
 }
 
+void Simulation::genParticleData(unsigned int count) {
+  for(unsigned int i = 0; i != count; i++) {
+    glm::vec4 mass_pos = glm::vec4(3 * i, 10 + i, 0.0f, 1.0);
+    glm::vec4 velocity_rotation = glm::vec4((15.0/i+1), 0.0, (60.0/i + 1), 0.0);
+    ParticleData data = {mass_pos, velocity_rotation};
+    particleData[0].push_back(data);
+    particleData[1].push_back(data);
+  }
+  for(auto i: particleData[0]) {
+    std::cout << i.pos_radius.x << std::endl;
+  }
+}
+
+void Simulation::particleSim() {
+  static int iter = 0;
+  particle->particleSim(particleData[iter%2], particleData[(iter + 1)%2], m_deltaTime);
+  iter++;
+}
+
 void Simulation::planeSetup() {
   planeShader.createProgram();
   planeShader.setVertex("../res/shader/planeShader.vs");
   planeShader.setFragment("../res/shader/planeShader.fs");
   planeShader.createShader();
+
   glGenVertexArrays(1, &planeVAO);
   glBindVertexArray(planeVAO);
 
   glGenBuffers(1, &planeVBO);
   glBindBuffer(GL_ARRAY_BUFFER, planeVBO);
 
-  glBufferData(GL_ARRAY_BUFFER, 18 * sizeof(float), NULL, GL_WRITE_ONLY);
-  float *data = (float *)glMapBufferRange(GL_ARRAY_BUFFER, 0, 18*sizeof(float), GL_MAP_WRITE_BIT | GL_MAP_INVALIDATE_BUFFER_BIT);
+  glBufferData(GL_ARRAY_BUFFER, 12 * sizeof(float), NULL, GL_STATIC_DRAW);
+  float *data = (float *)glMapBuffer(GL_ARRAY_BUFFER, GL_WRITE_ONLY);
+  ;
   *data++ = -100.0f;
   *data++ = 0.0f;
   *data++ = -100.0f;
 
-  *data = -100.0f;
-  *data = 0.0f;
-  *data = 100.0f;
+  *data++ = -100.0f;
+  *data++ = 0.0f;
+  *data++ = 100.0f;
 
-  *data = 100.0f;
-  *data = 0.0f;
-  *data = -100.0f;
+  *data++ = 100.0f;
+  *data++ = 0.0f;
+  *data++ = -100.0f;
 
-  /**data = -100.0f;
-  data++;
-  *data = 0.0f;
-  data++;
-  *data = 100.0f;
-  data++;
-
-  *data = 100.0f;
-  data++;
-  *data = 0.0f;
-  data++;
-  *data = -100.0f;
-  data++;
-
-  *data = 100.0f;
-  data++;
-  *data = 0.0f;
-  data++;
-  *data = 100.0f;
-  data++;
-  */
+  *data++ = 100.0f;
+  *data++ = 0.0f;
+  *data++ = 100.0f;
 
   glUnmapBuffer(GL_ARRAY_BUFFER);
+  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), 0);
+  glEnableVertexAttribArray(0);
 }

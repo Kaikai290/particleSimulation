@@ -14,6 +14,7 @@ add_executable(ParticleSimulator
 
   src/test.h
   src/simulation.cpp
+  src/simulation_opengl.cpp
   src/simulation.h
   src/particle.cpp
   src/particle_opengl.cpp

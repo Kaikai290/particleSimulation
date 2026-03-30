@@ -5,7 +5,7 @@ out vec4 fragColour;
 in vec3 o_normal;
 in vec3 o_pos;
 
-vec3 lightPosition = vec3(100.0f, 10.0f, 10.0f);
+vec3 lightPosition = vec3(10.0f, 10.0f, -100.0f);
 
 void main()
 {
