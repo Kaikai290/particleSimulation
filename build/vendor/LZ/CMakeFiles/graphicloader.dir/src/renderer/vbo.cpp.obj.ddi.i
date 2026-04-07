@@ -1,8 +1,8 @@
-# 0 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp"
+# 0 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp"
 # 0 "<built-in>"
 # 0 "<command-line>"
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp"
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.h" 1
+# 1 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp"
+# 1 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.h" 1
 
 
 
@@ -17,10 +17,10 @@ public:
 private:
   unsigned int vboID;
 };
-# 2 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp" 2
+# 2 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp" 2
 
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/glad/glad.h" 1
-# 47 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/glad/glad.h"
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/glad/glad.h" 1
+# 47 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/glad/glad.h"
 extern "C" {
 
 
@@ -30,15 +30,15 @@ struct gladGLversionStruct {
 };
 
 typedef void* (* GLADloadproc)(const char *name);
-# 83 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/glad/glad.h"
+# 83 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/glad/glad.h"
 extern struct gladGLversionStruct GLVersion;
 
 extern int gladLoadGL(void);
 
 extern int gladLoadGLLoader(GLADloadproc);
 
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h" 1
-# 149 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h" 1
+# 149 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 1 3 4
 # 9 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 3 4
 #pragma GCC diagnostic push
@@ -302,14 +302,14 @@ __extension__ typedef long long intmax_t;
 __extension__ typedef unsigned long long uintmax_t;
 # 12 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 2 3 4
 #pragma GCC diagnostic pop
-# 150 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h" 2
+# 150 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h" 2
 
-# 150 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 150 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef int32_t khronos_int32_t;
 typedef uint32_t khronos_uint32_t;
 typedef int64_t khronos_int64_t;
 typedef uint64_t khronos_uint64_t;
-# 242 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 242 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef signed char khronos_int8_t;
 typedef unsigned char khronos_uint8_t;
 typedef signed short int khronos_int16_t;
@@ -323,21 +323,21 @@ typedef unsigned short int khronos_uint16_t;
 
 typedef intptr_t khronos_intptr_t;
 typedef uintptr_t khronos_uintptr_t;
-# 264 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 264 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef signed long long int khronos_ssize_t;
 typedef unsigned long long int khronos_usize_t;
-# 275 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 275 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef float khronos_float_t;
-# 288 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 288 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef khronos_uint64_t khronos_utime_nanoseconds_t;
 typedef khronos_int64_t khronos_stime_nanoseconds_t;
-# 305 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
+# 305 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/KHR/khrplatform.h"
 typedef enum {
     KHRONOS_FALSE = 0,
     KHRONOS_TRUE = 1,
     KHRONOS_BOOLEAN_ENUM_FORCE_SIZE = 0x7FFFFFFF
 } khronos_boolean_enum_t;
-# 90 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/glad/glad.h" 2
+# 90 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/glad/glad.h" 2
 typedef unsigned int GLenum;
 typedef unsigned char GLboolean;
 typedef unsigned int GLbitfield;
@@ -384,7 +384,7 @@ typedef void (__attribute__((__stdcall__)) *GLDEBUGPROCAMD)(GLuint id,GLenum cat
 typedef unsigned short GLhalfNV;
 typedef GLintptr GLvdpauSurfaceNV;
 typedef void (__attribute__((__stdcall__)) *GLVULKANPROCNV)(void);
-# 1518 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glad/include/glad/glad.h"
+# 1518 "E:/work/particleSimulation/vendor/LZ/vendor/glad/include/glad/glad.h"
 extern int GLAD_GL_VERSION_1_0;
 typedef void (__attribute__((__stdcall__)) * PFNGLCULLFACEPROC)(GLenum mode);
 extern PFNGLCULLFACEPROC glad_glCullFace;
@@ -2559,72 +2559,72 @@ extern PFNGLPOLYGONOFFSETCLAMPPROC glad_glPolygonOffsetClamp;
 
 
 }
-# 4 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp" 2
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h" 1
-# 33 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp" 2
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h" 1
+# 33 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 extern "C" {
-# 103 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 103 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h" 1 3 4
 # 1 "C:/msys64/ucrt64/include/stddef.h" 1 3 4
 # 2 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h" 2 3 4
-# 104 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h" 2
-# 1366 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 104 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h" 2
+# 1366 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (*GLFWglproc)(void);
-# 1380 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1380 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (*GLFWvkproc)(void);
-# 1392 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1392 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWmonitor GLFWmonitor;
-# 1404 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1404 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWwindow GLFWwindow;
-# 1416 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1416 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWcursor GLFWcursor;
-# 1469 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1469 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void* (* GLFWallocatefun)(size_t size, void* user);
-# 1525 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1525 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void* (* GLFWreallocatefun)(void* block, size_t size, void* user);
-# 1567 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1567 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWdeallocatefun)(void* block, void* user);
-# 1591 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1591 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWerrorfun)(int error_code, const char* description);
-# 1614 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1614 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowposfun)(GLFWwindow* window, int xpos, int ypos);
-# 1636 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1636 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowsizefun)(GLFWwindow* window, int width, int height);
-# 1656 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1656 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowclosefun)(GLFWwindow* window);
-# 1676 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1676 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowrefreshfun)(GLFWwindow* window);
-# 1697 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1697 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowfocusfun)(GLFWwindow* window, int focused);
-# 1718 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1718 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowiconifyfun)(GLFWwindow* window, int iconified);
-# 1739 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1739 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowmaximizefun)(GLFWwindow* window, int maximized);
-# 1760 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1760 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWframebuffersizefun)(GLFWwindow* window, int width, int height);
-# 1781 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1781 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWwindowcontentscalefun)(GLFWwindow* window, float xscale, float yscale);
-# 1807 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1807 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWmousebuttonfun)(GLFWwindow* window, int button, int action, int mods);
-# 1830 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1830 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWcursorposfun)(GLFWwindow* window, double xpos, double ypos);
-# 1851 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1851 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWcursorenterfun)(GLFWwindow* window, int entered);
-# 1872 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1872 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWscrollfun)(GLFWwindow* window, double xoffset, double yoffset);
-# 1898 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1898 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWkeyfun)(GLFWwindow* window, int key, int scancode, int action, int mods);
-# 1919 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1919 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWcharfun)(GLFWwindow* window, unsigned int codepoint);
-# 1946 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1946 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWcharmodsfun)(GLFWwindow* window, unsigned int codepoint, int mods);
-# 1970 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1970 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWdropfun)(GLFWwindow* window, int path_count, const char* paths[]);
-# 1991 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 1991 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWmonitorfun)(GLFWmonitor* monitor, int event);
-# 2012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2012 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef void (* GLFWjoystickfun)(int jid, int event);
-# 2027 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2027 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWvidmode
 {
 
@@ -2646,7 +2646,7 @@ typedef struct GLFWvidmode
 
     int refreshRate;
 } GLFWvidmode;
-# 2061 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2061 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWgammaramp
 {
 
@@ -2662,7 +2662,7 @@ typedef struct GLFWgammaramp
 
     unsigned int size;
 } GLFWgammaramp;
-# 2090 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2090 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWimage
 {
 
@@ -2675,7 +2675,7 @@ typedef struct GLFWimage
 
     unsigned char* pixels;
 } GLFWimage;
-# 2114 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2114 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWgamepadstate
 {
 
@@ -2687,7 +2687,7 @@ typedef struct GLFWgamepadstate
 
     float axes[6];
 } GLFWgamepadstate;
-# 2138 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2138 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 typedef struct GLFWallocator
 {
 
@@ -2707,249 +2707,249 @@ typedef struct GLFWallocator
 
     void* user;
 } GLFWallocator;
-# 2221 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2221 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwInit(void);
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwTerminate(void);
-# 2287 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2287 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwInitHint(int hint, int value);
-# 2318 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2318 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwInitAllocator(const GLFWallocator* allocator);
-# 2393 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2393 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetVersion(int* major, int* minor, int* rev);
-# 2427 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2427 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetVersionString(void);
-# 2458 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2458 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetError(const char** description);
-# 2504 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2504 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWerrorfun glfwSetErrorCallback(GLFWerrorfun callback);
-# 2525 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2525 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetPlatform(void);
-# 2549 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2549 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwPlatformSupported(int platform);
-# 2578 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2578 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWmonitor** glfwGetMonitors(int* count);
-# 2602 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2602 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWmonitor* glfwGetPrimaryMonitor(void);
-# 2627 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2627 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetMonitorPos(GLFWmonitor* monitor, int* xpos, int* ypos);
-# 2658 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2658 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetMonitorWorkarea(GLFWmonitor* monitor, int* xpos, int* ypos, int* width, int* height);
-# 2693 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2693 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetMonitorPhysicalSize(GLFWmonitor* monitor, int* widthMM, int* heightMM);
-# 2728 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2728 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetMonitorContentScale(GLFWmonitor* monitor, float* xscale, float* yscale);
-# 2754 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2754 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetMonitorName(GLFWmonitor* monitor);
-# 2780 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2780 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetMonitorUserPointer(GLFWmonitor* monitor, void* pointer);
-# 2804 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2804 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void* glfwGetMonitorUserPointer(GLFWmonitor* monitor);
-# 2834 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2834 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWmonitorfun glfwSetMonitorCallback(GLFWmonitorfun callback);
-# 2868 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2868 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const GLFWvidmode* glfwGetVideoModes(GLFWmonitor* monitor, int* count);
-# 2896 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2896 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const GLFWvidmode* glfwGetVideoMode(GLFWmonitor* monitor);
-# 2929 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2929 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetGamma(GLFWmonitor* monitor, float gamma);
-# 2959 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 2959 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const GLFWgammaramp* glfwGetGammaRamp(GLFWmonitor* monitor);
-# 3000 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3000 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetGammaRamp(GLFWmonitor* monitor, const GLFWgammaramp* ramp);
-# 3019 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3019 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwDefaultWindowHints(void);
-# 3054 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3054 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwWindowHint(int hint, int value);
-# 3092 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3092 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwWindowHintString(int hint, const char* value);
-# 3236 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3236 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindow* glfwCreateWindow(int width, int height, const char* title, GLFWmonitor* monitor, GLFWwindow* share);
-# 3265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3265 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwDestroyWindow(GLFWwindow* window);
-# 3285 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3285 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwWindowShouldClose(GLFWwindow* window);
-# 3307 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3307 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowShouldClose(GLFWwindow* window, int value);
-# 3339 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3339 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetWindowTitle(GLFWwindow* window);
-# 3365 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3365 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowTitle(GLFWwindow* window, const char* title);
-# 3414 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3414 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowIcon(GLFWwindow* window, int count, const GLFWimage* images);
-# 3446 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3446 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetWindowPos(GLFWwindow* window, int* xpos, int* ypos);
-# 3481 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3481 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowPos(GLFWwindow* window, int xpos, int ypos);
-# 3511 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3511 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetWindowSize(GLFWwindow* window, int* width, int* height);
-# 3554 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3554 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowSizeLimits(GLFWwindow* window, int minwidth, int minheight, int maxwidth, int maxheight);
-# 3597 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3597 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowAspectRatio(GLFWwindow* window, int numer, int denom);
-# 3635 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3635 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowSize(GLFWwindow* window, int width, int height);
-# 3664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3664 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetFramebufferSize(GLFWwindow* window, int* width, int* height);
-# 3701 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3701 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetWindowFrameSize(GLFWwindow* window, int* left, int* top, int* right, int* bottom);
-# 3734 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3734 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetWindowContentScale(GLFWwindow* window, float* xscale, float* yscale);
-# 3761 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3761 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  float glfwGetWindowOpacity(GLFWwindow* window);
-# 3793 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3793 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowOpacity(GLFWwindow* window, float opacity);
-# 3821 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3821 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwIconifyWindow(GLFWwindow* window);
-# 3852 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3852 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwRestoreWindow(GLFWwindow* window);
-# 3877 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3877 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwMaximizeWindow(GLFWwindow* window);
-# 3909 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3909 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwShowWindow(GLFWwindow* window);
-# 3931 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3931 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwHideWindow(GLFWwindow* window);
-# 3970 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3970 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwFocusWindow(GLFWwindow* window);
-# 3997 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 3997 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwRequestWindowAttention(GLFWwindow* window);
-# 4019 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4019 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWmonitor* glfwGetWindowMonitor(GLFWwindow* window);
-# 4075 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4075 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowMonitor(GLFWwindow* window, GLFWmonitor* monitor, int xpos, int ypos, int width, int height, int refreshRate);
-# 4113 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4113 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetWindowAttrib(GLFWwindow* window, int attrib);
-# 4155 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4155 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowAttrib(GLFWwindow* window, int attrib, int value);
-# 4178 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4178 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetWindowUserPointer(GLFWwindow* window, void* pointer);
-# 4199 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4199 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void* glfwGetWindowUserPointer(GLFWwindow* window);
-# 4234 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4234 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowposfun glfwSetWindowPosCallback(GLFWwindow* window, GLFWwindowposfun callback);
-# 4266 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4266 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowsizefun glfwSetWindowSizeCallback(GLFWwindow* window, GLFWwindowsizefun callback);
-# 4306 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4306 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowclosefun glfwSetWindowCloseCallback(GLFWwindow* window, GLFWwindowclosefun callback);
-# 4342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4342 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowrefreshfun glfwSetWindowRefreshCallback(GLFWwindow* window, GLFWwindowrefreshfun callback);
-# 4377 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4377 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowfocusfun glfwSetWindowFocusCallback(GLFWwindow* window, GLFWwindowfocusfun callback);
-# 4411 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4411 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowiconifyfun glfwSetWindowIconifyCallback(GLFWwindow* window, GLFWwindowiconifyfun callback);
-# 4441 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4441 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowmaximizefun glfwSetWindowMaximizeCallback(GLFWwindow* window, GLFWwindowmaximizefun callback);
-# 4471 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4471 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWframebuffersizefun glfwSetFramebufferSizeCallback(GLFWwindow* window, GLFWframebuffersizefun callback);
-# 4502 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4502 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindowcontentscalefun glfwSetWindowContentScaleCallback(GLFWwindow* window, GLFWwindowcontentscalefun callback);
-# 4540 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4540 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwPollEvents(void);
-# 4585 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4585 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwWaitEvents(void);
-# 4634 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4634 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwWaitEventsTimeout(double timeout);
-# 4654 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4654 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwPostEmptyEvent(void);
-# 4679 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4679 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetInputMode(GLFWwindow* window, int mode);
-# 4749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4749 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetInputMode(GLFWwindow* window, int mode, int value);
-# 4778 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4778 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwRawMouseMotionSupported(void);
-# 4846 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4846 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetKeyName(int key, int scancode);
-# 4873 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4873 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetKeyScancode(int key);
-# 4912 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4912 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetKey(GLFWwindow* window, int key);
-# 4944 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4944 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetMouseButton(GLFWwindow* window, int button);
-# 4982 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 4982 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwGetCursorPos(GLFWwindow* window, double* xpos, double* ypos);
-# 5022 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5022 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetCursorPos(GLFWwindow* window, double xpos, double ypos);
-# 5060 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5060 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcursor* glfwCreateCursor(const GLFWimage* image, int xhot, int yhot);
-# 5108 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5108 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcursor* glfwCreateStandardCursor(int shape);
-# 5135 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5135 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwDestroyCursor(GLFWcursor* cursor);
-# 5162 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5162 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetCursor(GLFWwindow* window, GLFWcursor* cursor);
-# 5212 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5212 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWkeyfun glfwSetKeyCallback(GLFWwindow* window, GLFWkeyfun callback);
-# 5255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5255 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcharfun glfwSetCharCallback(GLFWwindow* window, GLFWcharfun callback);
-# 5297 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5297 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcharmodsfun glfwSetCharModsCallback(GLFWwindow* window, GLFWcharmodsfun callback);
-# 5339 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5339 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWmousebuttonfun glfwSetMouseButtonCallback(GLFWwindow* window, GLFWmousebuttonfun callback);
-# 5371 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5371 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcursorposfun glfwSetCursorPosCallback(GLFWwindow* window, GLFWcursorposfun callback);
-# 5402 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5402 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWcursorenterfun glfwSetCursorEnterCallback(GLFWwindow* window, GLFWcursorenterfun callback);
-# 5436 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5436 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWscrollfun glfwSetScrollCallback(GLFWwindow* window, GLFWscrollfun callback);
-# 5471 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5471 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWdropfun glfwSetDropCallback(GLFWwindow* window, GLFWdropfun callback);
-# 5495 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5495 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwJoystickPresent(int jid);
-# 5528 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5528 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const float* glfwGetJoystickAxes(int jid, int* count);
-# 5569 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5569 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const unsigned char* glfwGetJoystickButtons(int jid, int* count);
-# 5626 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5626 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const unsigned char* glfwGetJoystickHats(int jid, int* count);
-# 5657 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5657 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetJoystickName(int jid);
-# 5698 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5698 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetJoystickGUID(int jid);
-# 5724 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5724 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetJoystickUserPointer(int jid, void* pointer);
-# 5748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5748 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void* glfwGetJoystickUserPointer(int jid);
-# 5776 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5776 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwJoystickIsGamepad(int jid);
-# 5812 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5812 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWjoystickfun glfwSetJoystickCallback(GLFWjoystickfun callback);
-# 5846 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5846 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwUpdateGamepadMappings(const char* string);
-# 5878 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5878 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetGamepadName(int jid);
-# 5916 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5916 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwGetGamepadState(int jid, GLFWgamepadstate* state);
-# 5946 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5946 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetClipboardString(GLFWwindow* window, const char* string);
-# 5981 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 5981 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char* glfwGetClipboardString(GLFWwindow* window);
-# 6011 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6011 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  double glfwGetTime(void);
-# 6041 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6041 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSetTime(double time);
-# 6063 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6063 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  uint64_t glfwGetTimerValue(void);
-# 6083 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6083 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  uint64_t glfwGetTimerFrequency(void);
-# 6128 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6128 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwMakeContextCurrent(GLFWwindow* window);
-# 6149 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6149 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWwindow* glfwGetCurrentContext(void);
-# 6183 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6183 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSwapBuffers(GLFWwindow* window);
-# 6229 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6229 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  void glfwSwapInterval(int interval);
-# 6267 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6267 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwExtensionSupported(const char* extension);
-# 6309 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6309 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  GLFWglproc glfwGetProcAddress(const char* procname);
-# 6335 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6335 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  int glfwVulkanSupported(void);
-# 6379 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6379 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
  const char** glfwGetRequiredInstanceExtensions(uint32_t* count);
-# 6562 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
+# 6562 "E:/work/particleSimulation/vendor/LZ/vendor/glfw/include/GLFW/glfw3.h"
 }
-# 5 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp" 2
+# 5 "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp" 2
 
 VBO::VBO(const void *data, unsigned int size) {
   glad_glCreateBuffers(1, &vboID);

@@ -5,7 +5,8 @@
 #include "event.h"
 #include "glm/ext/matrix_float4x4.hpp"
 #include "glm/ext/vector_float4.hpp"
-#include "glm/gtc/type_ptr.hpp"
+#include "glm/gtc/random.hpp"
+#include "particle.h"
 #include "renderer/shader_manager.h"
 #include "window.h"
 #include <memory>
@@ -14,9 +15,12 @@ static bool firstMove = true;
 static float senstivity = 0.1;
 
 Simulation::Simulation() {
+  glEnable(GL_BLEND);
+  glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
   planeSetup();
+  genParticleData(m_data.particleCount);
   loadParticle();
-  genParticleData(PARTICLECOUNT);
+  particle->setContainer(*container);
 
   LZ::ScreenDim screen = LZ::Application::getApplication().getDimensions();
   mainCamera = std::make_shared<LZ::LazyCamera>(screen.width, screen.height);
@@ -24,6 +28,7 @@ Simulation::Simulation() {
       glm::radians(90.0f), mainCamera->getAspectRatio(), 0.1f, 10000.0f);
   mainCamera->setProjection(projection);
   mainCamera->move(0.0, 5.0, 5.0);
+  m_appData.camera = mainCamera;
 
   setUniforms();
 }
@@ -33,9 +38,13 @@ Simulation::~Simulation() {
   shutdown_opengl();
 }
 
-void Simulation::shutdown() {
-  particle.reset();
+void Simulation::reset() {
+  deletaParticleData();
+  genParticleData(m_data.particleCount);
+  resetParticlDataBuffer();
 }
+
+void Simulation::shutdown() { particle.reset(); }
 
 void Simulation::event(LZ::Event &event) {
   switch (event.getEventType()) {
@@ -53,13 +62,23 @@ void Simulation::event(LZ::Event &event) {
 }
 
 void Simulation::update(float deltaTime) {
-  LZ::Log::printInfo(1/deltaTime);
+  LZ::Log::printInfo(1 / deltaTime);
   m_deltaTime = deltaTime;
   mainCamera->turn(-(float)xOffset, (float)yOffset);
   mainCamera->update();
   xOffset = 0;
   yOffset = 0;
 
+  if (m_appData.countEdited) {
+    reset();
+    m_appData.countEdited = false;
+  }
+  if (m_appData.radiusEdited) {
+    reset();
+    m_appData.radiusEdited = false;
+  }
+  if (m_appData.paused)
+    return;
   particleSim();
 }
 
@@ -69,10 +88,11 @@ void Simulation::render() {
 
   updateData();
 
+  renderParticles();
   renderPlane();
 
-  renderParticles();
-
+  if (!m_appData.paused)
+    iter++;
 }
 
 void Simulation::processKey(LZ::KeyEvent &keyEvent) {
@@ -101,9 +121,25 @@ void Simulation::processKey(LZ::KeyEvent &keyEvent) {
       mainCamera->moveRight(m_deltaTime * (-moveSpeed));
     mainCamera->update();
     break;
+  case GLFW_KEY_T:
+    if (keyEvent.getAction() != GLFW_RELEASE) {
+      if (m_appData.cursorLock) {
+        glfwSetInputMode(LZ::Application::getApplication().getWindow(),
+                         GLFW_CURSOR, GLFW_CURSOR_NORMAL);
+        m_appData.cursorLock = false;
+      } else {
+        glfwSetInputMode(LZ::Application::getApplication().getWindow(),
+                         GLFW_CURSOR, GLFW_CURSOR_DISABLED);
+        m_appData.cursorLock = true;
+        firstMove = true;
+      }
+    }
   }
 }
 void Simulation::processMouseMove(LZ::MouseMoveEvent &mouseEvent) {
+  if (!m_appData.cursorLock)
+    return;
+
   if (firstMove == true) {
     m_lastX = mouseEvent.getXpos();
     m_lastY = mouseEvent.getYpos();
@@ -116,56 +152,28 @@ void Simulation::processMouseMove(LZ::MouseMoveEvent &mouseEvent) {
 }
 
 void Simulation::genParticleData(unsigned int count) {
-  for(unsigned int i = 0; i != count; i++) {
-    glm::vec4 mass_pos = glm::vec4(3 * i, 10 + i, 0.0f, 1.0);
-    glm::vec4 velocity_rotation = glm::vec4((15.0/i+1), 0.0, (60.0/i + 1), 0.0);
-    ParticleData data = {mass_pos, velocity_rotation};
-    particleData[0].push_back(data);
-    particleData[1].push_back(data);
+  for (unsigned int i = 0; i != count; i++) {
+    glm::vec4 pos_radius =
+        glm::vec4(glm::linearRand(container->origin.x,
+                                  container->origin.x + container->dimension.x),
+                  glm::linearRand(container->origin.y,
+                                  container->origin.y + container->dimension.y),
+                  glm::linearRand(container->origin.z,
+                                  container->origin.z + container->dimension.z),
+                  m_data.radius);
+    glm::vec4 velocity_mass =
+        glm::vec4(glm::linearRand(-3, 3), glm::linearRand(-3, 3),
+                  glm::linearRand(-3, 3), 1.0);
+    ParticleData data = {pos_radius, velocity_mass};
+    m_data.particleData[0].push_back(data);
+    m_data.particleData[1].push_back(data);
   }
-  for(auto i: particleData[0]) {
-    std::cout << i.pos_radius.x << std::endl;
-  }
+}
+void Simulation::deletaParticleData() {
+  m_data.particleData[0].clear();
+  m_data.particleData[1].clear();
 }
 
-void Simulation::particleSim() {
-  static int iter = 0;
-  particle->particleSim(particleData[iter%2], particleData[(iter + 1)%2], m_deltaTime);
-  iter++;
-}
+/*
 
-void Simulation::planeSetup() {
-  planeShader.createProgram();
-  planeShader.setVertex("../res/shader/planeShader.vs");
-  planeShader.setFragment("../res/shader/planeShader.fs");
-  planeShader.createShader();
-
-  glGenVertexArrays(1, &planeVAO);
-  glBindVertexArray(planeVAO);
-
-  glGenBuffers(1, &planeVBO);
-  glBindBuffer(GL_ARRAY_BUFFER, planeVBO);
-
-  glBufferData(GL_ARRAY_BUFFER, 12 * sizeof(float), NULL, GL_STATIC_DRAW);
-  float *data = (float *)glMapBuffer(GL_ARRAY_BUFFER, GL_WRITE_ONLY);
-  ;
-  *data++ = -100.0f;
-  *data++ = 0.0f;
-  *data++ = -100.0f;
-
-  *data++ = -100.0f;
-  *data++ = 0.0f;
-  *data++ = 100.0f;
-
-  *data++ = 100.0f;
-  *data++ = 0.0f;
-  *data++ = -100.0f;
-
-  *data++ = 100.0f;
-  *data++ = 0.0f;
-  *data++ = 100.0f;
-
-  glUnmapBuffer(GL_ARRAY_BUFFER);
-  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), 0);
-  glEnableVertexAttribArray(0);
-}
+*/

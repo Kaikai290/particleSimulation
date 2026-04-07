@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/angel/Desktop/Kai's Work/particlesimulator
+# Install script for directory: E:/work/particleSimulation
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,13 +39,13 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/cmake_install.cmake")
+  include("E:/work/particleSimulation/build/vendor/LZ/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/install_local_manifest.txt"
+  file(WRITE "E:/work/particleSimulation/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -61,6 +61,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "E:/work/particleSimulation/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

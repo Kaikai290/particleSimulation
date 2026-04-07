@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/glm/glm
+# Install script for directory: E:/work/particleSimulation/vendor/LZ/vendor/glm/glm
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/vendor/glm/glm/install_local_manifest.txt"
+  file(WRITE "E:/work/particleSimulation/build/vendor/LZ/vendor/glm/glm/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

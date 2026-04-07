@@ -6,116 +6,116 @@
 	"config" : "",
 	"cxx-modules" : {},
 	"database-info" : null,
-	"dir-cur-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ",
-	"dir-cur-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ",
-	"dir-top-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build",
-	"dir-top-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator",
+	"dir-cur-bld" : "E:/work/particleSimulation/build/vendor/LZ",
+	"dir-cur-src" : "E:/work/particleSimulation/vendor/LZ",
+	"dir-top-bld" : "E:/work/particleSimulation/build",
+	"dir-top-src" : "E:/work/particleSimulation",
 	"exports" : [],
 	"forward-modules-from-target-dirs" : [],
 	"include-dirs" : 
 	[
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\src",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glad\\include",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui\\backends",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glfw\\include",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glm"
+		"E:\\work\\particleSimulation\\vendor\\LZ\\src",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glad\\include",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\imgui",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\imgui\\backends",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glfw\\include",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glm"
 	],
 	"language" : "CXX",
 	"linked-target-dirs" : [],
-	"module-dir" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/CMakeFiles/graphicloader.dir",
+	"module-dir" : "E:/work/particleSimulation/build/vendor/LZ/CMakeFiles/graphicloader.dir",
 	"sources" : 
 	{
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/application.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/application.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/application.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/camera.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/camera.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/camera.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/event.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/event.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/event.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/input.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/input.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/input.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/log.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/log.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/log.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/ibo.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/ibo.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/renderer/ibo.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/shader_manager.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/shader_manager.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/renderer/shader_manager.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/texture_manager.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/texture_manager.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/renderer/texture_manager.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/vao.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vao.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/renderer/vao.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/renderer/vbo.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/renderer/vbo.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/renderer/vbo.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/src/window.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/src/window.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/src/window.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/backends/imgui_impl_glfw.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/backends/imgui_impl_glfw.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/backends/imgui_impl_glfw.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/backends/imgui_impl_opengl3.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/backends/imgui_impl_opengl3.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/backends/imgui_impl_opengl3.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_demo.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_draw.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_draw.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_draw.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_tables.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_tables.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_tables.cpp"
 		},
 		"vendor/LZ/CMakeFiles/graphicloader.dir/vendor/imgui/imgui_widgets.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_widgets.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_widgets.cpp"
 		}
 	}
 }

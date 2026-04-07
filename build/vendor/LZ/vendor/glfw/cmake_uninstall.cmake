@@ -1,9 +1,9 @@
 
-if (NOT EXISTS "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/vendor/glfw/install_manifest.txt")
-    message(FATAL_ERROR "Cannot find install manifest: \"C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/vendor/glfw/install_manifest.txt\"")
+if (NOT EXISTS "E:/work/particleSimulation/build/vendor/LZ/vendor/glfw/install_manifest.txt")
+    message(FATAL_ERROR "Cannot find install manifest: \"E:/work/particleSimulation/build/vendor/LZ/vendor/glfw/install_manifest.txt\"")
 endif()
 
-file(READ "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/vendor/glfw/install_manifest.txt" files)
+file(READ "E:/work/particleSimulation/build/vendor/LZ/vendor/glfw/install_manifest.txt" files)
 string(REGEX REPLACE "\n" ";" files "${files}")
 
 foreach (file ${files})

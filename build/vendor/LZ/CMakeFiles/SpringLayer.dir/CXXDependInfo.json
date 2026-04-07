@@ -6,31 +6,31 @@
 	"config" : "",
 	"cxx-modules" : {},
 	"database-info" : null,
-	"dir-cur-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ",
-	"dir-cur-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ",
-	"dir-top-bld" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build",
-	"dir-top-src" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator",
+	"dir-cur-bld" : "E:/work/particleSimulation/build/vendor/LZ",
+	"dir-cur-src" : "E:/work/particleSimulation/vendor/LZ",
+	"dir-top-bld" : "E:/work/particleSimulation/build",
+	"dir-top-src" : "E:/work/particleSimulation",
 	"exports" : [],
 	"forward-modules-from-target-dirs" : [],
 	"include-dirs" : 
 	[
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\src",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glad\\include",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\imgui\\backends",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glfw\\include",
-		"C:\\Users\\angel\\Desktop\\Kai's Work\\particlesimulator\\vendor\\LZ\\vendor\\glm"
+		"E:\\work\\particleSimulation\\vendor\\LZ\\src",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glad\\include",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\imgui",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\imgui\\backends",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glfw\\include",
+		"E:\\work\\particleSimulation\\vendor\\LZ\\vendor\\glm"
 	],
 	"language" : "CXX",
 	"linked-target-dirs" : [],
-	"module-dir" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/build/vendor/LZ/CMakeFiles/SpringLayer.dir",
+	"module-dir" : "E:/work/particleSimulation/build/vendor/LZ/CMakeFiles/SpringLayer.dir",
 	"sources" : 
 	{
 		"vendor/LZ/CMakeFiles/SpringLayer.dir/example/src/main.cpp.obj" : 
 		{
 			"language" : "CXX",
-			"source" : "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/example/src/main.cpp"
+			"source" : "E:/work/particleSimulation/vendor/LZ/example/src/main.cpp"
 		}
 	}
 }

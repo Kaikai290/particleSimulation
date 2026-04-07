@@ -8,6 +8,8 @@ set (CMAKE_CXX_STANDARD 17)
 
 include_directories( ${CMAKE_CURRENT_SOURCE_DIR}/vendor/LZ/src)
 include_directories( ${CMAKE_CURRENT_SOURCE_DIR}/vendor/LZ/vendor/glad/include)
+include_directories( ${CMAKE_CURRENT_SOURCE_DIR}/vendor/LZ/vendor/imgui)
+include_directories( ${CMAKE_CURRENT_SOURCE_DIR}/vendor/LZ/vendor/imgui/backends)
 
 add_executable(ParticleSimulator
   src/main.cpp
@@ -19,6 +21,12 @@ add_executable(ParticleSimulator
   src/particle.cpp
   src/particle_opengl.cpp
   src/particle.h
+  src/container.cpp
+  src/container_opengl.cpp
+  src/container.h
+
+  src/gui/sim_gui.cpp
+  src/gui/sim_gui.h
 )
 
 add_subdirectory("./vendor/LZ")

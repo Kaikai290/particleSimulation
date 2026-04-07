@@ -5,27 +5,29 @@
 #include "glm/gtc/quaternion.hpp"
 #include "simulation.h"
 #include "window.h"
+#include <windows.h>
 
 void Simulation::loadParticle() {
   particle = std::make_shared<Particle>();
   particle->makeSphere();
-  particle->loadSphere();
   particle->makeShader();
+  particle->setupParticleComputeShader(m_data.particleData[0], m_data.particleData[1], m_data.particleCount);
+  particle->loadSphere(m_data.particleData[0]);
 }
 
 void Simulation::renderParticles() {
+
   ShaderManager particleShader = particle->getShader();
   particleShader.useShader();
-  GLuint particleVAO = particle->getVAO();
+  GLuint particleVAO = particle->getVAO(iter%2);
   glBindVertexArray(particleVAO);
-  glDrawArraysInstanced(GL_TRIANGLES, 0, particle->getVerticesCount(), PARTICLECOUNT);
+  glDrawArraysInstanced(GL_TRIANGLES, 0, particle->getVerticesCount(), m_data.particleCount);
 }
 
 void Simulation::renderPlane() {
-  planeShader.useShader();
-  glBindVertexArray(planeVAO);
-  glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
+  container->render();
 }
+
 
 void Simulation::setUniforms() {
   glm::mat4 view = mainCamera->getView();
@@ -37,10 +39,21 @@ void Simulation::setUniforms() {
   glBindBufferBase(GL_UNIFORM_BUFFER, 0, pvBuffer);
   //mvpIndex = glGetUniformBlockIndex(planeShader.ShaderProgram, "mvp");
   //glUniformBlockBinding(planeShader.ShaderProgram, mvpIndex, 1);
-  glGenBuffers(1, &particleBuffer);
-  glBindBuffer(GL_UNIFORM_BUFFER, particleBuffer);
-  glBufferData(GL_UNIFORM_BUFFER, PARTICLECOUNT * sizeof(glm::vec4) * 2, particleData[0].data(), GL_DYNAMIC_DRAW);
-  glBindBufferBase(GL_UNIFORM_BUFFER, 1, particleBuffer);
+  glm::vec3& origin = container->origin;
+  glm::vec3& dimension = container->dimension;
+  struct containerData {
+    glm::vec3 origin;
+    unsigned int :32;
+    glm::vec3 dimension;
+    unsigned int :32;
+  };
+  containerData data;
+  data.origin = origin;
+  data.dimension = dimension;
+  glGenBuffers(1, &containerDataBuffer);
+  glBindBuffer(GL_UNIFORM_BUFFER, containerDataBuffer);
+  glBufferData(GL_UNIFORM_BUFFER, sizeof(containerData), &data, GL_DYNAMIC_DRAW);
+  glBindBufferBase(GL_UNIFORM_BUFFER, 1, containerDataBuffer);
 }
 
 void Simulation::updateData() {
@@ -50,13 +63,44 @@ void Simulation::updateData() {
   glBindBuffer(GL_UNIFORM_BUFFER, pvBuffer);
   glBufferData(GL_UNIFORM_BUFFER, sizeof(glm::mat4), &pv, GL_DYNAMIC_DRAW);
 
-  glBindBuffer(GL_UNIFORM_BUFFER, particleBuffer);
-  glBufferData(GL_UNIFORM_BUFFER, PARTICLECOUNT * sizeof(glm::vec4) * 2, particleData[0].data(), GL_DYNAMIC_DRAW);
+  glm::vec3& origin = container->origin;
+  glm::vec3& dimension = container->dimension;
+  struct containerData {
+    glm::vec3 origin;
+    unsigned int :32;
+    glm::vec3 dimension;
+    unsigned int :32;
+  };
+  containerData data;
+  data.origin = origin;
+  data.dimension = dimension;
+  glBindBuffer(GL_UNIFORM_BUFFER, containerDataBuffer);
+  glBufferData(GL_UNIFORM_BUFFER, sizeof(containerData), &data, GL_DYNAMIC_DRAW);
+}
+
+void Simulation::particleSim() {
+  //particle->particleSim(m_data.particleData[iter % 2],
+//                        m_data.particleData[(iter + 1) % 2], m_deltaTime);
+  particle->particleComputeShader.useShader();
+  particle->particleComputeShader.setFloat("timestep", m_deltaTime);
+  particle->particleComputeShader.setInt("particlecount" , (int)m_data.particleData[0].size());
+
+
+  glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, particle->particleComputeBuffer[iter%2]);
+  glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, particle->particleComputeBuffer[(iter%2) + 1]);
+  glDispatchCompute(256, 1, 1);
+}
+
+void Simulation::resetParticlDataBuffer() {
+  particle->setComputeBuffer(m_data.particleData[0]);
+  iter = 0;
+}
+
+void Simulation::planeSetup() {
+  container = std::make_shared<Container>();
 }
 
 void Simulation::shutdown_opengl() {
-  glDeleteVertexArrays(1, &planeVAO);
-  glDeleteBuffers(1, &planeVBO);
   glDeleteBuffers(1, &pvBuffer);
-  glDeleteBuffers(1, &particleBuffer);
+  glDeleteBuffers(1, &containerDataBuffer);
 }

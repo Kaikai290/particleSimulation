@@ -1,10 +1,10 @@
-# 0 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 0 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 # 0 "<built-in>"
 # 0 "<command-line>"
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
-# 130 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 1
-# 61 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 130 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 1
+# 61 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
        
 
 
@@ -12,11 +12,11 @@
 
 
 
-# 1 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imconfig.h" 1
-# 15 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imconfig.h"
+# 1 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imconfig.h" 1
+# 15 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imconfig.h"
        
-# 69 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
-# 77 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 69 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
+# 77 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/float.h" 1 3 4
 # 653 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/float.h" 3 4
 # 1 "C:/msys64/ucrt64/include/float.h" 1 3 4
@@ -246,14 +246,14 @@ extern long double __attribute__((__cdecl__)) _chgsignl (long double);
 
 }
 # 654 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/float.h" 2 3 4
-# 78 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
+# 78 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h" 1 3 4
 # 1 "C:/msys64/ucrt64/include/stdarg.h" 1 3 4
 # 140 "C:/msys64/ucrt64/include/stdarg.h" 3 4
 # 1 "C:/msys64/ucrt64/include/_mingw_stdarg.h" 1 3 4
 # 141 "C:/msys64/ucrt64/include/stdarg.h" 2 3 4
 # 2 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h" 2 3 4
-# 79 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
+# 79 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h" 1 3 4
 # 1 "C:/msys64/ucrt64/include/stddef.h" 1 3 4
 # 13 "C:/msys64/ucrt64/include/stddef.h" 3 4
@@ -280,7 +280,7 @@ typedef struct {
   long double __max_align_ld __attribute__((__aligned__(__alignof__(long double))));
 } max_align_t;
 # 2 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h" 2 3 4
-# 80 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
+# 80 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
 # 1 "C:/msys64/ucrt64/include/string.h" 1 3
 # 21 "C:/msys64/ucrt64/include/string.h" 3
 extern "C" {
@@ -546,8 +546,8 @@ extern "C" {
 
 }
 # 226 "C:/msys64/ucrt64/include/string.h" 2 3
-# 81 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
-# 95 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 81 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
+# 95 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 # 1 "C:/msys64/ucrt64/include/assert.h" 1 3
 # 17 "C:/msys64/ucrt64/include/assert.h" 3
 # 1 "C:/msys64/ucrt64/include/c++/15.2.0/stdlib.h" 1 3
@@ -1598,8 +1598,8 @@ __attribute__ ((__dllimport__)) void __attribute__((__cdecl__)) __attribute__ ((
 
 
 }
-# 96 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 2
-# 149 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 96 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 2
+# 149 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wpragmas"
 #pragma GCC diagnostic ignored "-Wfloat-equal"
@@ -1752,30 +1752,30 @@ struct ImVec2
     constexpr ImVec2() : x(0.0f), y(0.0f) { }
     constexpr ImVec2(float _x, float _y) : x(_x), y(_y) { }
     float& operator[] (size_t idx) { 
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                              (void) ((!!(
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                              idx == 0 || idx == 1
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                              )) || (_assert(
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                              "idx == 0 || idx == 1"
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",300),0))
-# 300 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",300),0))
+# 300 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                             ; return ((float*)(void*)(char*)this)[idx]; }
     float operator[] (size_t idx) const { 
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                              (void) ((!!(
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                              idx == 0 || idx == 1
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                              )) || (_assert(
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                              "idx == 0 || idx == 1"
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",301),0))
-# 301 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",301),0))
+# 301 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                             ; return ((const float*)(const void*)(const char*)this)[idx]; }
 
 
@@ -1793,27 +1793,27 @@ struct ImVec4
 
 };
 
-# 340 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 340 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 typedef ImU64 ImTextureID;
-# 364 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 364 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 
 struct ImTextureRef
 {
     ImTextureRef() { _TexData = 
-# 367 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 367 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                         __null
-# 367 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 367 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                             ; _TexID = ((ImTextureID)0); }
     ImTextureRef(ImTextureID tex_id) { _TexData = 
-# 368 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 368 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                         __null
-# 368 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 368 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                             ; _TexID = tex_id; }
 
     ImTextureRef(void* tex_id) { _TexData = 
-# 370 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 370 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                         __null
-# 370 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 370 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                             ; _TexID = (ImTextureID)(size_t)tex_id; }
 
 
@@ -1837,14 +1837,14 @@ namespace ImGui
 
 
     ImGuiContext* CreateContext(ImFontAtlas* shared_font_atlas = 
-# 392 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 392 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                           __null
-# 392 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 392 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                               );
     void DestroyContext(ImGuiContext* ctx = 
-# 393 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 393 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                               __null
-# 393 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 393 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                   );
     ImGuiContext* GetCurrentContext();
     void SetCurrentContext(ImGuiContext* ctx);
@@ -1860,34 +1860,34 @@ namespace ImGui
 
 
     void ShowDemoWindow(bool* p_open = 
-# 407 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 407 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                          __null
-# 407 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 407 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              );
     void ShowMetricsWindow(bool* p_open = 
-# 408 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 408 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                             __null
-# 408 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 408 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                 );
     void ShowDebugLogWindow(bool* p_open = 
-# 409 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 409 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                              __null
-# 409 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 409 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                  );
     void ShowIDStackToolWindow(bool* p_open = 
-# 410 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 410 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                 __null
-# 410 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 410 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                     );
     void ShowAboutWindow(bool* p_open = 
-# 411 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 411 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                           __null
-# 411 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 411 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                               );
     void ShowStyleEditor(ImGuiStyle* ref = 
-# 412 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 412 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                              __null
-# 412 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 412 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                  );
     bool ShowStyleSelector(const char* label);
     void ShowFontSelector(const char* label);
@@ -1896,28 +1896,28 @@ namespace ImGui
 
 
     void StyleColorsDark(ImGuiStyle* dst = 
-# 419 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 419 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                              __null
-# 419 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 419 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                  );
     void StyleColorsLight(ImGuiStyle* dst = 
-# 420 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 420 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                               __null
-# 420 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 420 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                   );
     void StyleColorsClassic(ImGuiStyle* dst = 
-# 421 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 421 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                 __null
-# 421 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 421 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                     );
-# 435 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 435 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool Begin(const char* name, bool* p_open = 
-# 435 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 435 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                   __null
-# 435 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 435 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                       , ImGuiWindowFlags flags = 0);
     void End();
-# 456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool BeginChild(const char* str_id, const ImVec2& size = ImVec2(0, 0), ImGuiChildFlags child_flags = 0, ImGuiWindowFlags window_flags = 0);
     bool BeginChild(ImGuiID id, const ImVec2& size = ImVec2(0, 0), ImGuiChildFlags child_flags = 0, ImGuiWindowFlags window_flags = 0);
     void EndChild();
@@ -1939,13 +1939,13 @@ namespace ImGui
     void SetNextWindowPos(const ImVec2& pos, ImGuiCond cond = 0, const ImVec2& pivot = ImVec2(0, 0));
     void SetNextWindowSize(const ImVec2& size, ImGuiCond cond = 0);
     void SetNextWindowSizeConstraints(const ImVec2& size_min, const ImVec2& size_max, ImGuiSizeCallback custom_callback = 
-# 476 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 476 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                             __null
-# 476 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 476 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                 , void* custom_callback_data = 
-# 476 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 476 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                __null
-# 476 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 476 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                    );
     void SetNextWindowContentSize(const ImVec2& size);
     void SetNextWindowCollapsed(bool collapsed, ImGuiCond cond = 0);
@@ -1974,7 +1974,7 @@ namespace ImGui
     void SetScrollHereY(float center_y_ratio = 0.5f);
     void SetScrollFromPosX(float local_x, float center_x_ratio = 0.5f);
     void SetScrollFromPosY(float local_y, float center_y_ratio = 0.5f);
-# 521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void PushFont(ImFont* font, float font_size_base_unscaled);
     void PopFont();
     ImFont* GetFont();
@@ -2008,7 +2008,7 @@ namespace ImGui
     ImU32 GetColorU32(const ImVec4& col);
     ImU32 GetColorU32(ImU32 col, float alpha_mul = 1.0f);
     const ImVec4& GetStyleColorVec4(ImGuiCol idx);
-# 565 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 565 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     ImVec2 GetCursorScreenPos();
     void SetCursorScreenPos(const ImVec2& pos);
     ImVec2 GetContentRegionAvail();
@@ -2035,7 +2035,7 @@ namespace ImGui
     float GetTextLineHeightWithSpacing();
     float GetFrameHeight();
     float GetFrameHeightWithSpacing();
-# 603 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 603 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void PushID(const char* str_id);
     void PushID(const char* str_id_begin, const char* str_id_end);
     void PushID(const void* ptr_id);
@@ -2048,9 +2048,9 @@ namespace ImGui
 
 
     void TextUnformatted(const char* text, const char* text_end = 
-# 614 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 614 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                     __null
-# 614 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 614 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                         );
     void Text(const char* fmt, ...) __attribute__((format(gnu_printf, 1, 1 +1)));
     void TextV(const char* fmt, va_list args) __attribute__((format(gnu_printf, 1, 0)));
@@ -2079,18 +2079,18 @@ namespace ImGui
     bool RadioButton(const char* label, bool active);
     bool RadioButton(const char* label, int* v, int v_button);
     void ProgressBar(float fraction, const ImVec2& size_arg = ImVec2(-1.17549435082228750796873653722224568e-38F
-# 641 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 641 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                , 0), const char* overlay = 
-# 641 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 641 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                            __null
-# 641 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 641 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                );
     void Bullet();
     bool TextLink(const char* label);
     bool TextLinkOpenURL(const char* label, const char* url = 
-# 644 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 644 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                 __null
-# 644 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 644 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                     );
 
 
@@ -2111,50 +2111,50 @@ namespace ImGui
     bool Combo(const char* label, int* current_item, const char* const items[], int items_count, int popup_max_height_in_items = -1);
     bool Combo(const char* label, int* current_item, const char* items_separated_by_zeros, int popup_max_height_in_items = -1);
     bool Combo(const char* label, int* current_item, const char* (*getter)(void* user_data, int idx), void* user_data, int items_count, int popup_max_height_in_items = -1);
-# 677 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 677 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool DragFloat(const char* label, float* v, float v_speed = 1.0f, float v_min = 0.0f, float v_max = 0.0f, const char* format = "%.3f", ImGuiSliderFlags flags = 0);
     bool DragFloat2(const char* label, float v[2], float v_speed = 1.0f, float v_min = 0.0f, float v_max = 0.0f, const char* format = "%.3f", ImGuiSliderFlags flags = 0);
     bool DragFloat3(const char* label, float v[3], float v_speed = 1.0f, float v_min = 0.0f, float v_max = 0.0f, const char* format = "%.3f", ImGuiSliderFlags flags = 0);
     bool DragFloat4(const char* label, float v[4], float v_speed = 1.0f, float v_min = 0.0f, float v_max = 0.0f, const char* format = "%.3f", ImGuiSliderFlags flags = 0);
     bool DragFloatRange2(const char* label, float* v_current_min, float* v_current_max, float v_speed = 1.0f, float v_min = 0.0f, float v_max = 0.0f, const char* format = "%.3f", const char* format_max = 
-# 681 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 681 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                                               __null
-# 681 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 681 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                                   , ImGuiSliderFlags flags = 0);
     bool DragInt(const char* label, int* v, float v_speed = 1.0f, int v_min = 0, int v_max = 0, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool DragInt2(const char* label, int v[2], float v_speed = 1.0f, int v_min = 0, int v_max = 0, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool DragInt3(const char* label, int v[3], float v_speed = 1.0f, int v_min = 0, int v_max = 0, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool DragInt4(const char* label, int v[4], float v_speed = 1.0f, int v_min = 0, int v_max = 0, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool DragIntRange2(const char* label, int* v_current_min, int* v_current_max, float v_speed = 1.0f, int v_min = 0, int v_max = 0, const char* format = "%d", const char* format_max = 
-# 686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                             __null
-# 686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                 , ImGuiSliderFlags flags = 0);
     bool DragScalar(const char* label, ImGuiDataType data_type, void* p_data, float v_speed = 1.0f, const void* p_min = 
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                           __null
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                               , const void* p_max = 
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                     __null
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                         , const char* format = 
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                __null
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                    , ImGuiSliderFlags flags = 0);
     bool DragScalarN(const char* label, ImGuiDataType data_type, void* p_data, int components, float v_speed = 1.0f, const void* p_min = 
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                            __null
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                , const void* p_max = 
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                      __null
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                          , const char* format = 
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                                 __null
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                     , ImGuiSliderFlags flags = 0);
 
 
@@ -2173,52 +2173,52 @@ namespace ImGui
     bool SliderInt3(const char* label, int v[3], int v_min, int v_max, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool SliderInt4(const char* label, int v[4], int v_min, int v_max, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool SliderScalar(const char* label, ImGuiDataType data_type, void* p_data, const void* p_min, const void* p_max, const char* format = 
-# 705 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 705 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                              __null
-# 705 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 705 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                  , ImGuiSliderFlags flags = 0);
     bool SliderScalarN(const char* label, ImGuiDataType data_type, void* p_data, int components, const void* p_min, const void* p_max, const char* format = 
-# 706 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 706 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                               __null
-# 706 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 706 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                   , ImGuiSliderFlags flags = 0);
     bool VSliderFloat(const char* label, const ImVec2& size, float* v, float v_min, float v_max, const char* format = "%.3f", ImGuiSliderFlags flags = 0);
     bool VSliderInt(const char* label, const ImVec2& size, int* v, int v_min, int v_max, const char* format = "%d", ImGuiSliderFlags flags = 0);
     bool VSliderScalar(const char* label, const ImVec2& size, ImGuiDataType data_type, void* p_data, const void* p_min, const void* p_max, const char* format = 
-# 709 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 709 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                   __null
-# 709 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 709 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                       , ImGuiSliderFlags flags = 0);
 
 
 
 
     bool InputText(const char* label, char* buf, size_t buf_size, ImGuiInputTextFlags flags = 0, ImGuiInputTextCallback callback = 
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                      __null
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                          , void* user_data = 
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                              __null
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                  );
     bool InputTextMultiline(const char* label, char* buf, size_t buf_size, const ImVec2& size = ImVec2(0, 0), ImGuiInputTextFlags flags = 0, ImGuiInputTextCallback callback = 
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                  __null
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                      , void* user_data = 
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                                          __null
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                              );
     bool InputTextWithHint(const char* label, const char* hint, char* buf, size_t buf_size, ImGuiInputTextFlags flags = 0, ImGuiInputTextCallback callback = 
-# 716 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 716 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                __null
-# 716 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 716 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                    , void* user_data = 
-# 716 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 716 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                        __null
-# 716 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 716 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                            );
     bool InputFloat(const char* label, float* v, float step = 0.0f, float step_fast = 0.0f, const char* format = "%.3f", ImGuiInputTextFlags flags = 0);
     bool InputFloat2(const char* label, float v[2], const char* format = "%.3f", ImGuiInputTextFlags flags = 0);
@@ -2230,30 +2230,30 @@ namespace ImGui
     bool InputInt4(const char* label, int v[4], ImGuiInputTextFlags flags = 0);
     bool InputDouble(const char* label, double* v, double step = 0.0, double step_fast = 0.0, const char* format = "%.6f", ImGuiInputTextFlags flags = 0);
     bool InputScalar(const char* label, ImGuiDataType data_type, void* p_data, const void* p_step = 
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                       __null
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                           , const void* p_step_fast = 
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                       __null
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                           , const char* format = 
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                  __null
-# 726 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 726 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                      , ImGuiInputTextFlags flags = 0);
     bool InputScalarN(const char* label, ImGuiDataType data_type, void* p_data, int components, const void* p_step = 
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                        __null
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                            , const void* p_step_fast = 
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                        __null
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                            , const char* format = 
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                   __null
-# 727 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 727 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                       , ImGuiInputTextFlags flags = 0);
 
 
@@ -2263,9 +2263,9 @@ namespace ImGui
     bool ColorEdit4(const char* label, float col[4], ImGuiColorEditFlags flags = 0);
     bool ColorPicker3(const char* label, float col[3], ImGuiColorEditFlags flags = 0);
     bool ColorPicker4(const char* label, float col[4], ImGuiColorEditFlags flags = 0, const float* ref_col = 
-# 735 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 735 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                __null
-# 735 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 735 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                    );
     bool ColorButton(const char* desc_id, const ImVec4& col, ImGuiColorEditFlags flags = 0, const ImVec2& size = ImVec2(0, 0));
     void SetColorEditOptions(ImGuiColorEditFlags flags);
@@ -2297,12 +2297,12 @@ namespace ImGui
 
     bool Selectable(const char* label, bool selected = false, ImGuiSelectableFlags flags = 0, const ImVec2& size = ImVec2(0, 0));
     bool Selectable(const char* label, bool* p_selected, ImGuiSelectableFlags flags = 0, const ImVec2& size = ImVec2(0, 0));
-# 774 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 774 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     ImGuiMultiSelectIO* BeginMultiSelect(ImGuiMultiSelectFlags flags, int selection_size = -1, int items_count = -1);
     ImGuiMultiSelectIO* EndMultiSelect();
     void SetNextItemSelectionUserData(ImGuiSelectionUserData selection_user_data);
     bool IsItemToggledSelection();
-# 786 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 786 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool BeginListBox(const char* label, const ImVec2& size = ImVec2(0, 0));
     void EndListBox();
     bool ListBox(const char* label, int* current_item, const char* const items[], int items_count, int height_in_items = -1);
@@ -2311,40 +2311,40 @@ namespace ImGui
 
 
     void PlotLines(const char* label, const float* values, int values_count, int values_offset = 0, const char* overlay_text = 
-# 793 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 793 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                  __null
-# 793 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 793 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                      , float scale_min = 3.40282346638528859811704183484516925e+38F
-# 793 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 793 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                 , float scale_max = 3.40282346638528859811704183484516925e+38F
-# 793 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 793 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                            , ImVec2 graph_size = ImVec2(0, 0), int stride = sizeof(float));
     void PlotLines(const char* label, float(*values_getter)(void* data, int idx), void* data, int values_count, int values_offset = 0, const char* overlay_text = 
-# 794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                     __null
-# 794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                         , float scale_min = 3.40282346638528859811704183484516925e+38F
-# 794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                    , float scale_max = 3.40282346638528859811704183484516925e+38F
-# 794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                                               , ImVec2 graph_size = ImVec2(0, 0));
     void PlotHistogram(const char* label, const float* values, int values_count, int values_offset = 0, const char* overlay_text = 
-# 795 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 795 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                      __null
-# 795 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 795 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                          , float scale_min = 3.40282346638528859811704183484516925e+38F
-# 795 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 795 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                     , float scale_max = 3.40282346638528859811704183484516925e+38F
-# 795 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 795 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                , ImVec2 graph_size = ImVec2(0, 0), int stride = sizeof(float));
     void PlotHistogram(const char* label, float (*values_getter)(void* data, int idx), void* data, int values_count, int values_offset = 0, const char* overlay_text = 
-# 796 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 796 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                          __null
-# 796 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 796 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                              , float scale_min = 3.40282346638528859811704183484516925e+38F
-# 796 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 796 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                         , float scale_max = 3.40282346638528859811704183484516925e+38F
-# 796 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 796 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                                                    , ImVec2 graph_size = ImVec2(0, 0));
 
 
@@ -2353,9 +2353,9 @@ namespace ImGui
     void Value(const char* prefix, int v);
     void Value(const char* prefix, unsigned int v);
     void Value(const char* prefix, float v, const char* float_format = 
-# 803 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 803 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                          __null
-# 803 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 803 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                              );
 
 
@@ -2370,9 +2370,9 @@ namespace ImGui
     bool BeginMenu(const char* label, bool enabled = true);
     void EndMenu();
     bool MenuItem(const char* label, const char* shortcut = 
-# 816 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 816 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                               __null
-# 816 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 816 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                   , bool selected = false, bool enabled = true);
     bool MenuItem(const char* label, const char* shortcut, bool* p_selected, bool enabled = true);
 
@@ -2392,38 +2392,38 @@ namespace ImGui
     bool BeginItemTooltip();
     void SetItemTooltip(const char* fmt, ...) __attribute__((format(gnu_printf, 1, 1 +1)));
     void SetItemTooltipV(const char* fmt, va_list args) __attribute__((format(gnu_printf, 1, 0)));
-# 846 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 846 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool BeginPopup(const char* str_id, ImGuiWindowFlags flags = 0);
     bool BeginPopupModal(const char* name, bool* p_open = 
-# 847 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 847 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                             __null
-# 847 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 847 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 , ImGuiWindowFlags flags = 0);
     void EndPopup();
-# 857 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 857 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void OpenPopup(const char* str_id, ImGuiPopupFlags popup_flags = 0);
     void OpenPopup(ImGuiID id, ImGuiPopupFlags popup_flags = 0);
     void OpenPopupOnItemClick(const char* str_id = 
-# 859 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 859 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                      __null
-# 859 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 859 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                          , ImGuiPopupFlags popup_flags = 0);
     void CloseCurrentPopup();
-# 871 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 871 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool BeginPopupContextItem(const char* str_id = 
-# 871 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 871 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                       __null
-# 871 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 871 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                           , ImGuiPopupFlags popup_flags = 0);
     bool BeginPopupContextWindow(const char* str_id = 
-# 872 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 872 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                         __null
-# 872 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 872 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                             , ImGuiPopupFlags popup_flags = 0);
     bool BeginPopupContextVoid(const char* str_id = 
-# 873 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 873 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                       __null
-# 873 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 873 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                           , ImGuiPopupFlags popup_flags = 0);
 
 
@@ -2431,13 +2431,13 @@ namespace ImGui
 
 
     bool IsPopupOpen(const char* str_id, ImGuiPopupFlags flags = 0);
-# 902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool BeginTable(const char* str_id, int columns, ImGuiTableFlags flags = 0, const ImVec2& outer_size = ImVec2(0.0f, 0.0f), float inner_width = 0.0f);
     void EndTable();
     void TableNextRow(ImGuiTableRowFlags row_flags = 0, float min_row_height = 0.0f);
     bool TableNextColumn();
     bool TableSetColumnIndex(int column_n);
-# 916 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 916 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void TableSetupColumn(const char* label, ImGuiTableColumnFlags flags = 0, float init_width_or_weight = 0.0f, ImGuiID user_id = 0);
     void TableSetupScrollFreeze(int cols, int rows);
     void TableHeader(const char* label);
@@ -2463,9 +2463,9 @@ namespace ImGui
 
 
     void Columns(int count = 1, const char* id = 
-# 940 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 940 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                    __null
-# 940 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 940 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                        , bool borders = true);
     void NextColumn();
     int GetColumnIndex();
@@ -2480,9 +2480,9 @@ namespace ImGui
     bool BeginTabBar(const char* str_id, ImGuiTabBarFlags flags = 0);
     void EndTabBar();
     bool BeginTabItem(const char* label, bool* p_open = 
-# 953 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 953 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                           __null
-# 953 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 953 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                               , ImGuiTabItemFlags flags = 0);
     void EndTabItem();
     bool TabItemButton(const char* label, ImGuiTabItemFlags flags = 0);
@@ -2492,9 +2492,9 @@ namespace ImGui
 
     void LogToTTY(int auto_open_depth = -1);
     void LogToFile(int auto_open_depth = -1, const char* filename = 
-# 961 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 961 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                       __null
-# 961 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 961 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                           );
     void LogToClipboard(int auto_open_depth = -1);
     void LogFinish();
@@ -2582,9 +2582,9 @@ namespace ImGui
 
 
     ImVec2 CalcTextSize(const char* text, const char* text_end = 
-# 1047 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 1047 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                  __null
-# 1047 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1047 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                      , bool hide_text_after_double_hash = false, float wrap_width = -1.0f);
 
 
@@ -2604,7 +2604,7 @@ namespace ImGui
     int GetKeyPressedAmount(ImGuiKey key, float repeat_delay, float rate);
     const char* GetKeyName(ImGuiKey key);
     void SetNextFrameWantCaptureKeyboard(bool want_capture_keyboard);
-# 1087 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1087 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool Shortcut(ImGuiKeyChord key_chord, ImGuiInputFlags flags = 0);
     void SetNextItemShortcut(ImGuiKeyChord key_chord, ImGuiInputFlags flags = 0);
 
@@ -2628,9 +2628,9 @@ namespace ImGui
     int GetMouseClickedCount(ImGuiMouseButton button);
     bool IsMouseHoveringRect(const ImVec2& r_min, const ImVec2& r_max, bool clip = true);
     bool IsMousePosValid(const ImVec2* mouse_pos = 
-# 1109 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 1109 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                      __null
-# 1109 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1109 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                          );
     bool IsAnyMouseDown();
     ImVec2 GetMousePos();
@@ -2655,9 +2655,9 @@ namespace ImGui
     void LoadIniSettingsFromMemory(const char* ini_data, size_t ini_size=0);
     void SaveIniSettingsToDisk(const char* ini_filename);
     const char* SaveIniSettingsToMemory(size_t* out_ini_size = 
-# 1132 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 1132 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                           __null
-# 1132 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1132 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                               );
 
 
@@ -2678,9 +2678,9 @@ namespace ImGui
 
 
     void SetAllocatorFunctions(ImGuiMemAllocFunc alloc_func, ImGuiMemFreeFunc free_func, void* user_data = 
-# 1151 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 1151 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                              __null
-# 1151 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1151 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                  );
     void GetAllocatorFunctions(ImGuiMemAllocFunc* p_alloc_func, ImGuiMemFreeFunc* p_free_func, void** p_user_data);
     void* MemAlloc(size_t size);
@@ -2733,7 +2733,7 @@ enum ImGuiWindowFlags_
 
 
 };
-# 1213 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1213 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImGuiChildFlags_
 {
     ImGuiChildFlags_None = 0,
@@ -2805,7 +2805,7 @@ enum ImGuiInputTextFlags_
     ImGuiInputTextFlags_CallbackCharFilter = 1 << 21,
     ImGuiInputTextFlags_CallbackResize = 1 << 22,
     ImGuiInputTextFlags_CallbackEdit = 1 << 23,
-# 1292 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1292 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     ImGuiInputTextFlags_WordWrap = 1 << 24,
 
 
@@ -3166,7 +3166,7 @@ enum ImGuiKey : int
 
     ImGuiKey_NamedKey_END,
     ImGuiKey_NamedKey_COUNT = ImGuiKey_NamedKey_END - ImGuiKey_NamedKey_BEGIN,
-# 1663 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1663 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     ImGuiMod_None = 0,
     ImGuiMod_Ctrl = 1 << 12,
     ImGuiMod_Shift = 1 << 13,
@@ -3310,7 +3310,7 @@ enum ImGuiCol_
     ImGuiCol_NavHighlight = ImGuiCol_NavCursor,
 
 };
-# 1815 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 1815 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImGuiStyleVar_
 {
 
@@ -3494,7 +3494,7 @@ enum ImGuiCond_
     ImGuiCond_FirstUseEver = 1 << 2,
     ImGuiCond_Appearing = 1 << 3,
 };
-# 2025 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2025 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImGuiTableFlags_
 {
 
@@ -3591,7 +3591,7 @@ enum ImGuiTableRowFlags_
     ImGuiTableRowFlags_None = 0,
     ImGuiTableRowFlags_Headers = 1 << 0,
 };
-# 2131 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2131 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImGuiTableBgTarget_
 {
     ImGuiTableBgTarget_None = 0,
@@ -3623,7 +3623,7 @@ struct ImGuiTableColumnSortSpecs
 
     ImGuiTableColumnSortSpecs() { memset((void*)this, 0, sizeof(*this)); }
 };
-# 2183 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2183 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImNewWrapper {};
 inline void* operator new(size_t, ImNewWrapper, void* ptr) { return ptr; }
 inline void operator delete(void*, ImNewWrapper, void*) {}
@@ -3632,7 +3632,7 @@ inline void operator delete(void*, ImNewWrapper, void*) {}
 
 
 template<typename T> void IM_DELETE(T* p) { if (p) { p->~T(); ImGui::MemFree(p); } }
-# 2203 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2203 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 
 template<typename T>
 struct ImVector
@@ -3648,22 +3648,22 @@ struct ImVector
 
 
     inline ImVector() { Size = Capacity = 0; Data = 
-# 2217 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2217 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                          __null
-# 2217 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2217 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                              ; }
     inline ImVector(const ImVector<T>& src) { Size = Capacity = 0; Data = 
-# 2218 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2218 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                          __null
-# 2218 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2218 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                              ; operator=(src); }
     inline ImVector<T>& operator=(const ImVector<T>& src) { clear(); resize(src.Size); if (Data && src.Data) memcpy(Data, src.Data, (size_t)Size * sizeof(T)); return *this; }
     inline ~ImVector() { if (Data) ImGui::MemFree(Data); }
 
     inline void clear() { if (Data) { Size = Capacity = 0; ImGui::MemFree(Data); Data = 
-# 2222 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2222 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                     __null
-# 2222 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2222 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                         ; } }
     inline void clear_delete() { for (int n = 0; n < Size; n++) IM_DELETE(Data[n]); clear(); }
     inline void clear_destruct() { for (int n = 0; n < Size; n++) Data[n].~T(); clear(); }
@@ -3674,30 +3674,30 @@ struct ImVector
     inline int max_size() const { return 0x7FFFFFFF / (int)sizeof(T); }
     inline int capacity() const { return Capacity; }
     inline T& operator[](int i) { 
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              i >= 0 && i < Size
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "i >= 0 && i < Size"
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2231),0))
-# 2231 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2231),0))
+# 2231 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                           ; return Data[i]; }
     inline const T& operator[](int i) const { 
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              i >= 0 && i < Size
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "i >= 0 && i < Size"
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2232),0))
-# 2232 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2232),0))
+# 2232 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                           ; return Data[i]; }
 
     inline T* begin() { return Data; }
@@ -3705,56 +3705,56 @@ struct ImVector
     inline T* end() { return Data + Size; }
     inline const T* end() const { return Data + Size; }
     inline T& front() { 
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              Size > 0
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "Size > 0"
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2238),0))
-# 2238 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2238),0))
+# 2238 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 ; return Data[0]; }
     inline const T& front() const { 
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              Size > 0
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "Size > 0"
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2239),0))
-# 2239 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2239),0))
+# 2239 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 ; return Data[0]; }
     inline T& back() { 
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              Size > 0
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "Size > 0"
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2240),0))
-# 2240 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2240),0))
+# 2240 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 ; return Data[Size - 1]; }
     inline const T& back() const { 
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              Size > 0
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "Size > 0"
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2241),0))
-# 2241 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2241),0))
+# 2241 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 ; return Data[Size - 1]; }
     inline void swap(ImVector<T>& rhs) { int rhs_size = rhs.Size; rhs.Size = Size; Size = rhs_size; int rhs_cap = rhs.Capacity; rhs.Capacity = Capacity; Capacity = rhs_cap; T* rhs_data = rhs.Data; rhs.Data = Data; Data = rhs_data; }
 
@@ -3762,17 +3762,17 @@ struct ImVector
     inline void resize(int new_size) { if (new_size > Capacity) reserve(_grow_capacity(new_size)); Size = new_size; }
     inline void resize(int new_size, const T& v) { if (new_size > Capacity) reserve(_grow_capacity(new_size)); if (new_size > Size) for (int n = Size; n < new_size; n++) memcpy(&Data[n], &v, sizeof(v)); Size = new_size; }
     inline void shrink(int new_size) { 
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              new_size <= Size
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "new_size <= Size"
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2247),0))
-# 2247 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2247),0))
+# 2247 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                         ; Size = new_size; }
     inline void reserve(int new_capacity) { if (new_capacity <= Capacity) return; T* new_data = (T*)ImGui::MemAlloc((size_t)new_capacity * sizeof(T)); if (Data) { memcpy(new_data, Data, (size_t)Size * sizeof(T)); ImGui::MemFree(Data); } Data = new_data; Capacity = new_capacity; }
     inline void reserve_discard(int new_capacity) { if (new_capacity <= Capacity) return; if (Data) ImGui::MemFree(Data); Data = (T*)ImGui::MemAlloc((size_t)new_capacity * sizeof(T)); Capacity = new_capacity; }
@@ -3780,70 +3780,70 @@ struct ImVector
 
     inline void push_back(const T& v) { if (Size == Capacity) reserve(_grow_capacity(Size + 1)); memcpy(&Data[Size], &v, sizeof(v)); Size++; }
     inline void pop_back() { 
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              Size > 0
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "Size > 0"
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2253),0))
-# 2253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2253),0))
+# 2253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                 ; Size--; }
     inline void push_front(const T& v) { if (Size == 0) push_back(v); else insert(Data, v); }
     inline T* erase(const T* it) { 
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              it >= Data && it < Data + Size
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "it >= Data && it < Data + Size"
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2255),0))
-# 2255 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2255),0))
+# 2255 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                       ; const ptrdiff_t off = it - Data; memmove(Data + off, Data + off + 1, ((size_t)Size - (size_t)off - 1) * sizeof(T)); Size--; return Data + off; }
     inline T* erase(const T* it, const T* it_last){ 
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              it >= Data && it < Data + Size && it_last >= it && it_last <= Data + Size
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "it >= Data && it < Data + Size && it_last >= it && it_last <= Data + Size"
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2256),0))
-# 2256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2256),0))
+# 2256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                  ; const ptrdiff_t count = it_last - it; const ptrdiff_t off = it - Data; memmove(Data + off, Data + off + count, ((size_t)Size - (size_t)off - (size_t)count) * sizeof(T)); Size -= (int)count; return Data + off; }
     inline T* erase_unsorted(const T* it) { 
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              it >= Data && it < Data + Size
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "it >= Data && it < Data + Size"
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2257),0))
-# 2257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2257),0))
+# 2257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                       ; const ptrdiff_t off = it - Data; if (it < Data + Size - 1) memcpy(Data + off, Data + Size - 1, sizeof(T)); Size--; return Data + off; }
     inline T* insert(const T* it, const T& v) { 
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              it >= Data && it <= Data + Size
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "it >= Data && it <= Data + Size"
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2258),0))
-# 2258 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2258),0))
+# 2258 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                        ; const ptrdiff_t off = it - Data; if (Size == Capacity) reserve(_grow_capacity(Size + 1)); if (off < (int)Size) memmove(Data + off + 1, Data + off, ((size_t)Size - (size_t)off) * sizeof(T)); memcpy(&Data[off], &v, sizeof(v)); Size++; return Data + off; }
     inline bool contains(const T& v) const { const T* data = Data; const T* data_end = Data + Size; while (data < data_end) if (*data++ == v) return true; return false; }
     inline T* find(const T& v) { T* data = Data; const T* data_end = Data + Size; while (data < data_end) if (*data == v) break; else ++data; return data; }
@@ -3852,21 +3852,21 @@ struct ImVector
     inline bool find_erase(const T& v) { const T* it = find(v); if (it < Data + Size) { erase(it); return true; } return false; }
     inline bool find_erase_unsorted(const T& v) { const T* it = find(v); if (it < Data + Size) { erase_unsorted(it); return true; } return false; }
     inline int index_from_ptr(const T* it) const { 
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              (void) ((!!(
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              it >= Data && it < Data + Size
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                              )) || (_assert(
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                              "it >= Data && it < Data + Size"
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                             ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2265),0))
-# 2265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                             ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2265),0))
+# 2265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                       ; const ptrdiff_t off = it - Data; return (int)off; }
 };
 
-# 2277 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2277 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiStyle
 {
 
@@ -3962,7 +3962,7 @@ struct ImGuiStyle
 
 
 };
-# 2387 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2387 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiKeyData
 {
     bool Down;
@@ -4022,7 +4022,7 @@ struct ImGuiIO
     float MouseDragThreshold;
     float KeyRepeatDelay;
     float KeyRepeatRate;
-# 2465 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2465 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool ConfigErrorRecovery;
     bool ConfigErrorRecoveryEnableAssert;
     bool ConfigErrorRecoveryEnableDebugLog;
@@ -4055,7 +4055,7 @@ struct ImGuiIO
 
 
     bool ConfigDebugIniSettings;
-# 2505 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2505 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     const char* BackendPlatformName;
     const char* BackendRendererName;
     void* BackendPlatformUserData;
@@ -4148,7 +4148,7 @@ struct ImGuiIO
     bool AppAcceptingEvents;
     ImWchar16 InputQueueSurrogate;
     ImVector<ImWchar> InputQueueCharacters;
-# 2609 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2609 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     float FontGlobalScale;
 
 
@@ -4162,7 +4162,7 @@ struct ImGuiIO
 
     ImGuiIO();
 };
-# 2636 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2636 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiInputTextCallbackData
 {
     ImGuiContext* Ctx;
@@ -4192,35 +4192,35 @@ struct ImGuiInputTextCallbackData
     ImGuiInputTextCallbackData();
     void DeleteChars(int pos, int bytes_count);
     void InsertChars(int pos, const char* text, const char* text_end = 
-# 2664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                      __null
-# 2664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                          );
     void SelectAll() { SelectionStart = 0; CursorPos = SelectionEnd = BufTextLen; }
     void SetSelection(int s, int e) { 
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                      (void) ((!!(
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      s >= 0 && s <= BufTextLen
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                      )) || (_assert(
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      "s >= 0 && s <= BufTextLen"
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                     ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2666),0))
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                     ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2666),0))
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                          ; 
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                                                            (void) ((!!(
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                            e >= 0 && e <= BufTextLen
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                                                            )) || (_assert(
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                            "e >= 0 && e <= BufTextLen"
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                                                           ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2666),0))
-# 2666 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                                                           ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2666),0))
+# 2666 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                ; SelectionStart = s; CursorPos = SelectionEnd = e; }
     void ClearSelection() { SelectionStart = SelectionEnd = BufTextLen; }
     bool HasSelection() const { return SelectionStart != SelectionEnd; }
@@ -4253,15 +4253,15 @@ struct ImGuiPayload
 
     ImGuiPayload() { Clear(); }
     void Clear() { SourceId = SourceParentId = 0; Data = 
-# 2697 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2697 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                            __null
-# 2697 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2697 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                ; DataSize = 0; memset(DataType, 0, sizeof(DataType)); DataFrameCount = -1; Preview = Delivery = false; }
     bool IsDataType(const char* type) const { return DataFrameCount != -1 && strcmp(type, DataType) == 0; }
     bool IsPreview() const { return Preview; }
     bool IsDelivery() const { return Delivery; }
 };
-# 2717 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2717 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiOnceUponAFrame
 {
     ImGuiOnceUponAFrame() { RefFrame = -1; }
@@ -4275,9 +4275,9 @@ struct ImGuiTextFilter
     ImGuiTextFilter(const char* default_filter = "");
     bool Draw(const char* label = "Filter (inc,-exc)", float width = 0.0f);
     bool PassFilter(const char* text, const char* text_end = 
-# 2729 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2729 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                            __null
-# 2729 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2729 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                ) const;
     void Build();
     void Clear() { InputBuf[0] = 0; Build(); }
@@ -4290,9 +4290,9 @@ struct ImGuiTextFilter
         const char* e;
 
         ImGuiTextRange() { b = e = 
-# 2740 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2740 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                  __null
-# 2740 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2740 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                      ; }
         ImGuiTextRange(const char* _b, const char* _e) { b = _b; e = _e; }
         bool empty() const { return b == e; }
@@ -4312,17 +4312,17 @@ struct ImGuiTextBuffer
 
     ImGuiTextBuffer() { }
     inline char operator[](int i) const { 
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                  (void) ((!!(
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  Buf.Data != 
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                  __null)) || (_assert(
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  "Buf.Data != __null"
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                 ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",2758),0))
-# 2758 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                 ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",2758),0))
+# 2758 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                             ; return Buf.Data[i]; }
     const char* begin() const { return Buf.Data ? &Buf.front() : EmptyString; }
     const char* end() const { return Buf.Data ? &Buf.back() : EmptyString; }
@@ -4333,9 +4333,9 @@ struct ImGuiTextBuffer
     void reserve(int capacity) { Buf.reserve(capacity); }
     const char* c_str() const { return Buf.Data ? Buf.Data : EmptyString; }
     void append(const char* str, const char* str_end = 
-# 2767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                      __null
-# 2767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                          );
     void appendf(const char* fmt, ...) __attribute__((format(gnu_printf, 2, 2 +1)));
     void appendfv(const char* fmt, va_list args) __attribute__((format(gnu_printf, 2, 0)));
@@ -4350,7 +4350,7 @@ struct ImGuiStoragePair
     ImGuiStoragePair(ImGuiID _key, float _val) { key = _key; val_f = _val; }
     ImGuiStoragePair(ImGuiID _key, void* _val) { key = _key; val_p = _val; }
 };
-# 2790 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2790 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiStorage
 {
 
@@ -4377,9 +4377,9 @@ struct ImGuiStorage
     bool* GetBoolRef(ImGuiID key, bool default_val = false);
     float* GetFloatRef(ImGuiID key, float default_val = 0.0f);
     void** GetVoidPtrRef(ImGuiID key, void* default_val = 
-# 2815 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 2815 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                       __null
-# 2815 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2815 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                           );
 
 
@@ -4398,7 +4398,7 @@ enum ImGuiListClipperFlags_
     ImGuiListClipperFlags_None = 0,
     ImGuiListClipperFlags_NoSetTableRowCounters = 1 << 0,
 };
-# 2854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiListClipper
 {
     ImGuiContext* Ctx;
@@ -4436,7 +4436,7 @@ struct ImGuiListClipper
 
 
 };
-# 2956 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 2956 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImColor
 {
     ImVec4 Value;
@@ -4453,7 +4453,7 @@ struct ImColor
     inline void SetHSV(float h, float s, float v, float a = 1.0f){ ImGui::ColorConvertHSVtoRGB(h, s, v, Value.x, Value.y, Value.z); Value.w = a; }
     static ImColor HSV(float h, float s, float v, float a = 1.0f) { float r, g, b; ImGui::ColorConvertHSVtoRGB(h, s, v, r, g, b); return ImColor(r, g, b, a); }
 };
-# 3014 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3014 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImGuiMultiSelectFlags_
 {
     ImGuiMultiSelectFlags_None = 0,
@@ -4511,7 +4511,7 @@ struct ImGuiSelectionRequest
     ImGuiSelectionUserData RangeFirstItem;
     ImGuiSelectionUserData RangeLastItem;
 };
-# 3088 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3088 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiSelectionBasicStorage
 {
 
@@ -4545,11 +4545,11 @@ struct ImGuiSelectionExternalStorage
     ImGuiSelectionExternalStorage();
     void ApplyRequests(ImGuiMultiSelectIO* ms_io);
 };
-# 3136 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3136 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 typedef unsigned short ImDrawIdx;
-# 3147 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3147 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 typedef void (*ImDrawCallback)(const ImDrawList* parent_list, const ImDrawCmd* cmd);
-# 3161 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3161 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImDrawCmd
 {
     ImVec4 ClipRect;
@@ -4577,7 +4577,7 @@ struct ImDrawVert
     ImVec2 uv;
     ImU32 col;
 };
-# 3197 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3197 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImDrawCmdHeader
 {
     ImVec4 ClipRect;
@@ -4639,7 +4639,7 @@ enum ImDrawListFlags_
     ImDrawListFlags_AntiAliasedFill = 1 << 2,
     ImDrawListFlags_AllowVtxOffset = 1 << 3,
 };
-# 3268 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3268 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImDrawList
 {
 
@@ -4674,7 +4674,7 @@ struct ImDrawList
     void PopTexture();
     inline ImVec2 GetClipRectMin() const { const ImVec4& cr = _ClipRectStack.back(); return ImVec2(cr.x, cr.y); }
     inline ImVec2 GetClipRectMax() const { const ImVec4& cr = _ClipRectStack.back(); return ImVec2(cr.z, cr.w); }
-# 3310 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3310 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void AddLine(const ImVec2& p1, const ImVec2& p2, ImU32 col, float thickness = 1.0f);
     void AddRect(const ImVec2& p_min, const ImVec2& p_max, ImU32 col, float rounding = 0.0f, ImDrawFlags flags = 0, float thickness = 1.0f);
     void AddRectFilled(const ImVec2& p_min, const ImVec2& p_max, ImU32 col, float rounding = 0.0f, ImDrawFlags flags = 0);
@@ -4690,18 +4690,18 @@ struct ImDrawList
     void AddEllipse(const ImVec2& center, const ImVec2& radius, ImU32 col, float rot = 0.0f, int num_segments = 0, float thickness = 1.0f);
     void AddEllipseFilled(const ImVec2& center, const ImVec2& radius, ImU32 col, float rot = 0.0f, int num_segments = 0);
     void AddText(const ImVec2& pos, ImU32 col, const char* text_begin, const char* text_end = 
-# 3324 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3324 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                         __null
-# 3324 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3324 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                             );
     void AddText(ImFont* font, float font_size, const ImVec2& pos, ImU32 col, const char* text_begin, const char* text_end = 
-# 3325 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3325 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                        __null
-# 3325 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3325 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                            , float wrap_width = 0.0f, const ImVec4* cpu_fine_clip_rect = 
-# 3325 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3325 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                          __null
-# 3325 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3325 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                              );
     void AddBezierCubic(const ImVec2& p1, const ImVec2& p2, const ImVec2& p3, const ImVec2& p4, ImU32 col, float thickness, int num_segments = 0);
     void AddBezierQuadratic(const ImVec2& p1, const ImVec2& p2, const ImVec2& p3, ImU32 col, float thickness, int num_segments = 0);
@@ -4736,7 +4736,7 @@ struct ImDrawList
     void PathBezierCubicCurveTo(const ImVec2& p2, const ImVec2& p3, const ImVec2& p4, int num_segments = 0);
     void PathBezierQuadraticCurveTo(const ImVec2& p2, const ImVec2& p3, int num_segments = 0);
     void PathRect(const ImVec2& rect_min, const ImVec2& rect_max, float rounding = 0.0f, ImDrawFlags flags = 0);
-# 3369 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3369 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void AddCallback(ImDrawCallback callback, void* userdata, size_t userdata_size = 0);
 
 
@@ -4769,7 +4769,7 @@ struct ImDrawList
 
     inline void PushTextureID(ImTextureRef tex_ref) { PushTexture(tex_ref); }
     inline void PopTextureID() { PopTexture(); }
-# 3409 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3409 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     void _SetDrawListSharedData(ImDrawListSharedData* data);
     void _ResetForNewFrame();
     void _ClearFreeMemory();
@@ -4807,7 +4807,7 @@ struct ImDrawData
     void DeIndexAllBuffers();
     void ScaleClipRects(const ImVec2& fb_scale);
 };
-# 3459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 enum ImTextureFormat
 {
     ImTextureFormat_RGBA32,
@@ -4832,7 +4832,7 @@ struct ImTextureRect
     unsigned short x, y;
     unsigned short w, h;
 };
-# 3491 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3491 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImTextureData
 {
 
@@ -4859,30 +4859,30 @@ struct ImTextureData
     void Create(ImTextureFormat format, int w, int h);
     void DestroyPixels();
     void* GetPixels() { 
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                      (void) ((!!(
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      Pixels != 
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                      __null)) || (_assert(
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      "Pixels != __null"
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                     ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3516),0))
-# 3516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                     ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3516),0))
+# 3516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                               ; return Pixels; }
     void* GetPixelsAt(int x, int y) { 
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                      (void) ((!!(
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      Pixels != 
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                      __null)) || (_assert(
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                      "Pixels != __null"
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                     ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3517),0))
-# 3517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                     ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3517),0))
+# 3517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                               ; return Pixels + (x + y * Width) * BytesPerPixel; }
     int GetSizeInBytes() const { return Width * Height * BytesPerPixel; }
     int GetPitch() const { return Width * BytesPerPixel; }
@@ -4970,9 +4970,9 @@ struct ImFontGlyphRangesBuilder
     inline void SetBit(size_t n) { int off = (int)(n >> 5); ImU32 mask = 1u << (n & 31); UsedChars[off] |= mask; }
     inline void AddChar(ImWchar c) { SetBit(c); }
     void AddText(const char* text, const char* text_end = 
-# 3603 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3603 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                     __null
-# 3603 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3603 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                         );
     void AddRanges(const ImWchar* ranges);
     void BuildRanges(ImVector<ImWchar>* out_ranges);
@@ -5003,62 +5003,62 @@ enum ImFontAtlasFlags_
     ImFontAtlasFlags_NoMouseCursors = 1 << 1,
     ImFontAtlasFlags_NoBakedLines = 1 << 2,
 };
-# 3653 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3653 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImFontAtlas
 {
     ImFontAtlas();
     ~ImFontAtlas();
     ImFont* AddFont(const ImFontConfig* font_cfg);
     ImFont* AddFontDefault(const ImFontConfig* font_cfg = 
-# 3658 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3658 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                              __null
-# 3658 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3658 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                  );
     ImFont* AddFontDefaultVector(const ImFontConfig* font_cfg = 
-# 3659 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3659 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                    __null
-# 3659 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3659 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                        );
     ImFont* AddFontDefaultBitmap(const ImFontConfig* font_cfg = 
-# 3660 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3660 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                    __null
-# 3660 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3660 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                        );
     ImFont* AddFontFromFileTTF(const char* filename, float size_pixels = 0.0f, const ImFontConfig* font_cfg = 
-# 3661 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3661 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                  __null
-# 3661 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3661 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                      , const ImWchar* glyph_ranges = 
-# 3661 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3661 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                      __null
-# 3661 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3661 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                          );
     ImFont* AddFontFromMemoryTTF(void* font_data, int font_data_size, float size_pixels = 0.0f, const ImFontConfig* font_cfg = 
-# 3662 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3662 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                   __null
-# 3662 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3662 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                       , const ImWchar* glyph_ranges = 
-# 3662 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3662 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                       __null
-# 3662 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3662 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                           );
     ImFont* AddFontFromMemoryCompressedTTF(const void* compressed_font_data, int compressed_font_data_size, float size_pixels = 0.0f, const ImFontConfig* font_cfg = 
-# 3663 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3663 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                         __null
-# 3663 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3663 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                             , const ImWchar* glyph_ranges = 
-# 3663 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3663 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                                             __null
-# 3663 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3663 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                                 );
     ImFont* AddFontFromMemoryCompressedBase85TTF(const char* compressed_font_data_base85, float size_pixels = 0.0f, const ImFontConfig* font_cfg = 
-# 3664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                       __null
-# 3664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                           , const ImWchar* glyph_ranges = 
-# 3664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                                           __null
-# 3664 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3664 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                               );
     void RemoveFont(ImFont* font);
 
@@ -5070,43 +5070,43 @@ struct ImFontAtlas
     void ClearInputData();
     void ClearFonts();
     void ClearTexData();
-# 3685 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3685 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     bool Build();
     void GetTexDataAsAlpha8(unsigned char** out_pixels, int* out_width, int* out_height, int* out_bytes_per_pixel = 
-# 3686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                               __null
-# 3686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                   );
     void GetTexDataAsRGBA32(unsigned char** out_pixels, int* out_width, int* out_height, int* out_bytes_per_pixel = 
-# 3687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                               __null
-# 3687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                   );
     void SetTexID(ImTextureID id) { 
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                  (void) ((!!(
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  TexRef._TexID == ((ImTextureID)0)
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                  )) || (_assert(
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  "TexRef._TexID == ((ImTextureID)0)"
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                 ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3688),0))
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                 ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3688),0))
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                 ; TexRef._TexData->TexID = id; }
     void SetTexID(ImTextureRef id) { 
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
                                                  (void) ((!!(
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  TexRef._TexID == ((ImTextureID)0) && id._TexData == 
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                  __null)) || (_assert(
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                  "TexRef._TexID == ((ImTextureID)0) && id._TexData == __null"
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-                                                 ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3689),0))
-# 3689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+                                                 ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3689),0))
+# 3689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                        ; TexRef._TexData->TexID = id._TexID; }
     bool IsBuilt() const { return Fonts.Size > 0 && TexIsBuilt; }
 
@@ -5130,11 +5130,11 @@ struct ImFontAtlas
     const ImWchar* GetGlyphRangesCyrillic();
     const ImWchar* GetGlyphRangesThai();
     const ImWchar* GetGlyphRangesVietnamese();
-# 3735 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3735 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
     ImFontAtlasRectId AddCustomRect(int width, int height, ImFontAtlasRect* out_r = 
-# 3735 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3735 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                              __null
-# 3735 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3735 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                  );
     void RemoveCustomRect(ImFontAtlasRectId id);
     bool GetCustomRect(ImFontAtlasRectId id, ImFontAtlasRect* out_r) const;
@@ -5191,9 +5191,9 @@ struct ImFontAtlas
     ImFontAtlasRect TempRect;
     inline ImFontAtlasRectId AddCustomRectRegular(int w, int h) { return AddCustomRect(w, h); }
     inline const ImFontAtlasRect* GetCustomRectByIndex(ImFontAtlasRectId id) { return GetCustomRect(id, &TempRect) ? &TempRect : 
-# 3790 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3790 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                                __null
-# 3790 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3790 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                    ; }
     inline void CalcCustomRectUV(const ImFontAtlasRect* r, ImVec2* out_uv_min, ImVec2* out_uv_max) const { *out_uv_min = r->uv0; *out_uv_max = r->uv1; }
     ImFontAtlasRectId AddCustomRectFontGlyph(ImFont* font, ImWchar codepoint, int w, int h, float advance_x, const ImVec2& offset = ImVec2(0, 0));
@@ -5283,9 +5283,9 @@ struct ImFont
     ~ImFont();
     bool IsGlyphInFont(ImWchar c);
     bool IsLoaded() const { return OwnerAtlas != 
-# 3878 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3878 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                       __null
-# 3878 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3878 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                           ; }
     const char* GetDebugName() const { return Sources.Size ? Sources[0]->Name : "<unknown>"; }
 
@@ -5294,19 +5294,19 @@ struct ImFont
 
     ImFontBaked* GetFontBaked(float font_size, float density = -1.0f);
     ImVec2 CalcTextSizeA(float size, float max_width, float wrap_width, const char* text_begin, const char* text_end = 
-# 3885 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3885 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                            __null
-# 3885 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3885 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                , const char** out_remaining = 
-# 3885 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3885 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                                               __null
-# 3885 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3885 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                   );
     const char* CalcWordWrapPosition(float size, const char* text, const char* text_end, float wrap_width);
     void RenderChar(ImDrawList* draw_list, float size, const ImVec2& pos, ImU32 col, ImWchar c, const ImVec4* cpu_fine_clip = 
-# 3887 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3887 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                                                                                                                                                     __null
-# 3887 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3887 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                         );
     void RenderText(ImDrawList* draw_list, float size, const ImVec2& pos, ImU32 col, const ImVec4& clip_rect, const char* text_begin, const char* text_end, float wrap_width = 0.0f, ImDrawTextFlags flags = 0);
 
@@ -5323,21 +5323,21 @@ struct ImFont
 inline ImTextureID ImTextureRef::GetTexID() const
 {
     
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
    (void) ((!!(
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
    !(_TexData != 
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
    __null 
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
    && _TexID != ((ImTextureID)0))
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
    )) || (_assert(
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
    "!(_TexData != __null && _TexID != ((ImTextureID)0))"
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-   ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3902),0))
-# 3902 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+   ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3902),0))
+# 3902 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                   ;
     return _TexData ? _TexData->TexID : _TexID;
 }
@@ -5349,22 +5349,22 @@ inline ImTextureID ImDrawCmd::GetTexID() const
 
     ImTextureID tex_id = TexRef._TexData ? TexRef._TexData->TexID : TexRef._TexID;
     if (TexRef._TexData != 
-# 3912 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3 4
+# 3912 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3 4
                           __null
-# 3912 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3912 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                               )
         
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
        (void) ((!!(
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
        tex_id != ((ImTextureID)0) && "ImDrawCmd is referring to ImTextureData that wasn't uploaded to graphics system. Backend must call ImTextureData::SetTexID() after handling ImTextureStatus_WantCreate request!"
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
        )) || (_assert(
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
        "tex_id != ((ImTextureID)0) && \"ImDrawCmd is referring to ImTextureData that wasn't uploaded to graphics system. Backend must call ImTextureData::SetTexID() after handling ImTextureStatus_WantCreate request!\""
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h",3913),0))
-# 3913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h",3913),0))
+# 3913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
                                                                                                                                                                                                                                     ;
     return tex_id;
 }
@@ -5381,7 +5381,7 @@ enum ImGuiViewportFlags_
     ImGuiViewportFlags_IsPlatformMonitor = 1 << 1,
     ImGuiViewportFlags_OwnedByApp = 1 << 2,
 };
-# 3937 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 3937 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 struct ImGuiViewport
 {
     ImGuiID ID;
@@ -5475,7 +5475,7 @@ struct ImGuiPlatformImeData
 
     ImGuiPlatformImeData() { memset((void*)this, 0, sizeof(*this)); }
 };
-# 4038 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 4038 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 namespace ImGui
 {
 
@@ -5492,7 +5492,7 @@ namespace ImGui
     ImVec2 GetContentRegionMax();
     ImVec2 GetWindowContentRegionMin();
     ImVec2 GetWindowContentRegionMax();
-# 4129 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 4129 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 }
 
 
@@ -5501,9 +5501,9 @@ namespace ImGui
 
 
 typedef ImFontAtlasRect ImFontAtlasCustomRect;
-# 4189 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui.h"
+# 4189 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui.h"
 #pragma GCC diagnostic pop
-# 131 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 131 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 
 
 
@@ -5633,9 +5633,9 @@ extern "C" {
   __attribute__ ((__dllimport__)) int __attribute__((__cdecl__)) __iscsym(int _C);
 # 134 "C:/msys64/ucrt64/include/ctype.h" 3
 }
-# 135 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 135 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/limits.h" 1 3 4
-# 136 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 136 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 # 1 "C:/msys64/ucrt64/include/c++/15.2.0/math.h" 1 3
 # 36 "C:/msys64/ucrt64/include/c++/15.2.0/math.h" 3
 # 1 "C:/msys64/ucrt64/include/c++/15.2.0/cmath" 1 3
@@ -26391,7 +26391,7 @@ using std::tgamma;
 using std::trunc;
 # 183 "C:/msys64/ucrt64/include/c++/15.2.0/math.h" 3
 using std::lerp;
-# 137 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 137 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 # 1 "C:/msys64/ucrt64/include/stdio.h" 1 3
 # 9 "C:/msys64/ucrt64/include/stdio.h" 3
 # 1 "C:/msys64/ucrt64/include/corecrt_stdio_config.h" 1 3
@@ -27842,9 +27842,9 @@ extern "C" {
 
 }
 # 1349 "C:/msys64/ucrt64/include/stdio.h" 2 3
-# 138 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 138 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 # 1 "C:/msys64/ucrt64/include/c++/15.2.0/stdlib.h" 1 3
-# 139 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 139 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 # 1 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 1 3 4
 # 9 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 3 4
 #pragma GCC diagnostic push
@@ -27894,7 +27894,7 @@ __extension__ typedef long long intmax_t;
 __extension__ typedef unsigned long long uintmax_t;
 # 12 "C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h" 2 3 4
 #pragma GCC diagnostic pop
-# 140 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 140 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
 
 # 1 "C:/msys64/ucrt64/include/inttypes.h" 1 3
 # 14 "C:/msys64/ucrt64/include/inttypes.h" 3
@@ -27933,8 +27933,8 @@ uintmax_t __attribute__((__cdecl__)) wcstoumax (const wchar_t* __restrict__ nptr
 
 
 }
-# 142 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
-# 174 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 142 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 2
+# 174 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 #pragma GCC diagnostic ignored "-Wpragmas"
 #pragma GCC diagnostic ignored "-Wfloat-equal"
 #pragma GCC diagnostic ignored "-Wint-to-pointer-cast"
@@ -27945,7 +27945,7 @@ uintmax_t __attribute__((__cdecl__)) wcstoumax (const wchar_t* __restrict__ nptr
 #pragma GCC diagnostic ignored "-Wmisleading-indentation"
 #pragma GCC diagnostic ignored "-Wstrict-overflow"
 #pragma GCC diagnostic ignored "-Wcast-qual"
-# 235 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 235 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 struct ImGuiDemoWindowData;
 static void ShowExampleAppMainMenuBar();
 static void ShowExampleAppAssetsBrowser(bool* p_open);
@@ -28042,9 +28042,9 @@ struct ImGuiDemoWindowData
 
     bool DisableSections = false;
     ExampleTreeNode* DemoTree = 
-# 330 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 330 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                __null
-# 330 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 330 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                    ;
 
     ~ImGuiDemoWindowData() { if (DemoTree) ExampleTree_DestroyNode(DemoTree); }
@@ -28058,21 +28058,21 @@ void ImGui::ShowDemoWindow(bool* p_open)
 
 
     
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
    (void) ((!!(
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
    ImGui::GetCurrentContext() != 
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
    __null 
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
    && "Missing Dear ImGui context. Refer to examples app!"
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
    )) || (_assert(
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
    "ImGui::GetCurrentContext() != __null && \"Missing Dear ImGui context. Refer to examples app!\""
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-   ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",342),0))
-# 342 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+   ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",342),0))
+# 342 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                         ;
 
 
@@ -28134,9 +28134,9 @@ void ImGui::ShowDemoWindow(bool* p_open)
     if (no_bring_to_front) window_flags |= ImGuiWindowFlags_NoBringToFrontOnFocus;
     if (unsaved_document) window_flags |= ImGuiWindowFlags_UnsavedDocument;
     if (no_close) p_open = 
-# 402 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 402 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                     __null
-# 402 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 402 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                         ;
 
 
@@ -28409,78 +28409,78 @@ static void DemoWindowMenuBar(ImGuiDemoWindowData* demo_data)
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 672, "Menu/Examples"); } while (0);
             ImGui::MenuItem("Main menu bar", 
-# 673 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 673 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                             __null
-# 673 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 673 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                 , &demo_data->ShowMainMenuBar);
 
             ImGui::SeparatorText("Mini apps");
             ImGui::MenuItem("Assets Browser", 
-# 676 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 676 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __null
-# 676 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 676 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                  , &demo_data->ShowAppAssetsBrowser);
             ImGui::MenuItem("Console", 
-# 677 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 677 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                       __null
-# 677 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 677 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                           , &demo_data->ShowAppConsole);
             ImGui::MenuItem("Custom rendering", 
-# 678 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 678 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 678 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 678 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , &demo_data->ShowAppCustomRendering);
             ImGui::MenuItem("Documents", 
-# 679 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 679 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                         __null
-# 679 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 679 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                             , &demo_data->ShowAppDocuments);
             ImGui::MenuItem("Log", 
-# 680 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 680 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                   __null
-# 680 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 680 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                       , &demo_data->ShowAppLog);
             ImGui::MenuItem("Property editor", 
-# 681 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 681 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                               __null
-# 681 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 681 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                   , &demo_data->ShowAppPropertyEditor);
             ImGui::MenuItem("Simple layout", 
-# 682 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 682 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                             __null
-# 682 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 682 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                 , &demo_data->ShowAppLayout);
             ImGui::MenuItem("Simple overlay", 
-# 683 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 683 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __null
-# 683 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 683 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                  , &demo_data->ShowAppSimpleOverlay);
 
             ImGui::SeparatorText("Concepts");
             ImGui::MenuItem("Auto-resizing window", 
-# 686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                    __null
-# 686 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 686 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                        , &demo_data->ShowAppAutoResize);
             ImGui::MenuItem("Constrained-resizing window", 
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                           __null
-# 687 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 687 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                               , &demo_data->ShowAppConstrainedResize);
             ImGui::MenuItem("Fullscreen window", 
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                 __null
-# 688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                     , &demo_data->ShowAppFullscreen);
             ImGui::MenuItem("Long text display", 
-# 689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                 __null
-# 689 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 689 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                     , &demo_data->ShowAppLongText);
             ImGui::MenuItem("Manipulating window titles", 
-# 690 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 690 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                          __null
-# 690 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 690 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                              , &demo_data->ShowAppWindowTitles);
 
             ImGui::EndMenu();
@@ -28496,9 +28496,9 @@ static void DemoWindowMenuBar(ImGuiDemoWindowData* demo_data)
 
 
             ImGui::MenuItem("Metrics/Debugger", 
-# 704 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 704 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 704 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 704 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , &demo_data->ShowMetrics, has_debug_tools);
             if (ImGui::BeginMenu("Debug Options"))
             {
@@ -28510,33 +28510,33 @@ static void DemoWindowMenuBar(ImGuiDemoWindowData* demo_data)
                 ImGui::EndMenu();
             }
             ImGui::MenuItem("Debug Log", 
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                         __null
-# 714 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 714 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                             , &demo_data->ShowDebugLog, has_debug_tools);
             ImGui::MenuItem("ID Stack Tool", 
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                             __null
-# 715 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 715 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                 , &demo_data->ShowIDStackTool, has_debug_tools);
             bool is_debugger_present = io.ConfigDebugIsDebuggerPresent;
             if (ImGui::MenuItem("Item Picker", 
-# 717 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 717 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                               __null
-# 717 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 717 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                   , false, has_debug_tools))
                 ImGui::DebugStartItemPicker();
             if (!is_debugger_present)
                 ImGui::SetItemTooltip("Requires io.ConfigDebugIsDebuggerPresent=true to be set.\n\nWe otherwise disable some extra features to avoid casual users crashing the application.");
             ImGui::MenuItem("Style Editor", 
-# 721 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 721 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                            __null
-# 721 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 721 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                , &demo_data->ShowStyleEditor);
             ImGui::MenuItem("About Dear ImGui", 
-# 722 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 722 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 722 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 722 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , &demo_data->ShowAbout);
 
             ImGui::EndMenu();
@@ -28557,9 +28557,9 @@ struct ExampleTreeNode
     char Name[28] = "";
     int UID = 0;
     ExampleTreeNode* Parent = 
-# 741 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 741 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                         __null
-# 741 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 741 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                             ;
     ImVector<ExampleTreeNode*> Childs;
     int IndexInParent = 0;
@@ -28585,56 +28585,56 @@ struct ExampleMemberInfo
 static const ExampleMemberInfo ExampleTreeNodeMemberInfos[]
 {
     { "MyName", ImGuiDataType_String, 1, 
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __builtin_offsetof (
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              ExampleTreeNode
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              , 
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              Name
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              ) 
-# 765 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 765 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                              },
     { "MyBool", ImGuiDataType_Bool, 1, 
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __builtin_offsetof (
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              ExampleTreeNode
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              , 
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              DataMyBool
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              ) 
-# 766 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 766 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                    },
     { "MyInt", ImGuiDataType_S32, 1, 
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __builtin_offsetof (
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              ExampleTreeNode
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              , 
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              DataMyInt
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              ) 
-# 767 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 767 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                   },
     { "MyVec2", ImGuiDataType_Float, 2, 
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __builtin_offsetof (
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              ExampleTreeNode
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              , 
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              DataMyVec2
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              ) 
-# 768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                    },
 };
 
@@ -28674,9 +28674,9 @@ static ExampleTreeNode* ExampleTree_CreateDemoTree()
     char name_buf[NAME_MAX_LEN];
     int uid = 0;
     ExampleTreeNode* node_L0 = ExampleTree_CreateNode("<ROOT>", ++uid, 
-# 806 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 806 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                       __null
-# 806 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 806 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                           );
     for (int idx_L0 = 0; idx_L0 < ROOT_ITEMS_COUNT; idx_L0++)
     {
@@ -29128,9 +29128,9 @@ static void DemoWindowWidgetsColorAndPickers()
         if (display_mode == 3) flags |= ImGuiColorEditFlags_DisplayHSV;
         if (display_mode == 4) flags |= ImGuiColorEditFlags_DisplayHex;
         ImGui::ColorPicker4("MyColor##4", (float*)&color, flags, ref_color ? &ref_color_v.x : 
-# 1256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                              __null
-# 1256 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1256 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                  );
 
         ImGui::Text("Set defaults in code:");
@@ -29236,7 +29236,7 @@ static void DemoWindowWidgetsComboBoxes()
             }
             ImGui::SetNextItemShortcut(ImGuiMod_Ctrl | ImGuiKey_F);
             filter.Draw("##Filter", -1.17549435082228750796873653722224568e-38F
-# 1360 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1360 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                            );
 
             for (int n = 0; n < ((int)(sizeof(items) / sizeof(*(items)))); n++)
@@ -29280,64 +29280,64 @@ static void DemoWindowWidgetsDataTypes()
     if (ImGui::TreeNode("Data Types"))
     {
         do { ImGui::DemoMarker("imgui_demo.cpp", 1402, "Widgets/Data Types"); } while (0);
-# 1425 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1425 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         const char s8_zero = 0, s8_one = 1, s8_fifty = 50, s8_min = -128, s8_max = 127;
         const ImU8 u8_zero = 0, u8_one = 1, u8_fifty = 50, u8_min = 0, u8_max = 255;
         const short s16_zero = 0, s16_one = 1, s16_fifty = 50, s16_min = -32768, s16_max = 32767;
         const ImU16 u16_zero = 0, u16_one = 1, u16_fifty = 50, u16_min = 0, u16_max = 65535;
         const ImS32 s32_zero = 0, s32_one = 1, s32_fifty = 50, s32_min = 
-# 1429 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1429 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                               (-0x7fffffff - 1)
-# 1429 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1429 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                      /2, s32_max = 0x7fffffff
-# 1429 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1429 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             /2, s32_hi_a = 0x7fffffff
-# 1429 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1429 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                      /2 - 100, s32_hi_b = 0x7fffffff
-# 1429 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1429 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                                     /2;
         const ImU32 u32_zero = 0, u32_one = 1, u32_fifty = 50, u32_min = 0, u32_max = 
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                      (0x7fffffff * 2U + 1U)
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                              /2, u32_hi_a = 
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                               (0x7fffffff * 2U + 1U)
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                       /2 - 100, u32_hi_b = 
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                                              (0x7fffffff * 2U + 1U)
-# 1430 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1430 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                                      /2;
         const ImS64 s64_zero = 0, s64_one = 1, s64_fifty = 50, s64_min = 
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                               (-9223372036854775807ll - 1)
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                        /2, s64_max = 
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                      9223372036854775807ll
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                               /2, s64_hi_a = 
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                               9223372036854775807ll
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                        /2 - 100, s64_hi_b = 
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                                              9223372036854775807ll
-# 1431 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1431 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                                       /2;
         const ImU64 u64_zero = 0, u64_one = 1, u64_fifty = 50, u64_min = 0, u64_max = 
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                      0xffffffffffffffffull
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                /2, u64_hi_a = 
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                               0xffffffffffffffffull
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                         /2 - 100, u64_hi_b = 
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                                              0xffffffffffffffffull
-# 1432 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1432 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                                        /2;
         const float f32_zero = 0.f, f32_one = 1.f, f32_lo_a = -10000000000.0f, f32_hi_a = +10000000000.0f;
         const double f64_zero = 0., f64_one = 1., f64_lo_a = -1000000000000000.0, f64_hi_a = +1000000000000000.0;
@@ -29363,92 +29363,92 @@ static void DemoWindowWidgetsDataTypes()
             "As with every widget in dear imgui, we never modify values unless there is a user interaction.\n"
             "You can override the clamping limits by using Ctrl+Click to input a value.");
         ImGui::DragScalar("drag s8", ImGuiDataType_S8, &s8_v, drag_speed, drag_clamp ? &s8_zero : 
-# 1456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &s8_fifty : 
-# 1456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   );
         ImGui::DragScalar("drag u8", ImGuiDataType_U8, &u8_v, drag_speed, drag_clamp ? &u8_zero : 
-# 1457 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1457 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1457 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1457 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &u8_fifty : 
-# 1457 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1457 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1457 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1457 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   , "%u ms");
         ImGui::DragScalar("drag s16", ImGuiDataType_S16, &s16_v, drag_speed, drag_clamp ? &s16_zero : 
-# 1458 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1458 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1458 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1458 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &s16_fifty : 
-# 1458 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1458 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1458 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1458 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   );
         ImGui::DragScalar("drag u16", ImGuiDataType_U16, &u16_v, drag_speed, drag_clamp ? &u16_zero : 
-# 1459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &u16_fifty : 
-# 1459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   , "%u ms");
         ImGui::DragScalar("drag s32", ImGuiDataType_S32, &s32_v, drag_speed, drag_clamp ? &s32_zero : 
-# 1460 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1460 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1460 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1460 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &s32_fifty : 
-# 1460 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1460 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1460 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1460 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   );
         ImGui::DragScalar("drag s32 hex", ImGuiDataType_S32, &s32_v, drag_speed, drag_clamp ? &s32_zero : 
-# 1461 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1461 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1461 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1461 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &s32_fifty : 
-# 1461 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1461 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1461 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1461 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   , "0x%08X");
         ImGui::DragScalar("drag u32", ImGuiDataType_U32, &u32_v, drag_speed, drag_clamp ? &u32_zero : 
-# 1462 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1462 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1462 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1462 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &u32_fifty : 
-# 1462 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1462 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1462 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1462 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   , "%u ms");
         ImGui::DragScalar("drag s64", ImGuiDataType_S64, &s64_v, drag_speed, drag_clamp ? &s64_zero : 
-# 1463 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1463 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1463 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1463 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &s64_fifty : 
-# 1463 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1463 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1463 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1463 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   );
         ImGui::DragScalar("drag u64", ImGuiDataType_U64, &u64_v, drag_speed, drag_clamp ? &u64_zero : 
-# 1464 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1464 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1464 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1464 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , drag_clamp ? &u64_fifty : 
-# 1464 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1464 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                                                               __null
-# 1464 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1464 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                   );
         ImGui::DragScalar("drag float", ImGuiDataType_Float, &f32_v, 0.005f, &f32_zero, &f32_one, "%f");
         ImGui::DragScalar("drag float log", ImGuiDataType_Float, &f32_v, 0.005f, &f32_zero, &f32_one, "%f", ImGuiSliderFlags_Logarithmic);
         ImGui::DragScalar("drag double", ImGuiDataType_Double, &f64_v, 0.0005f, &f64_zero, 
-# 1467 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1467 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                              __null
-# 1467 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1467 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                  , "%.10f grams");
         ImGui::DragScalar("drag double log",ImGuiDataType_Double, &f64_v, 0.0005f, &f64_zero, &f64_one, "0 < %.10f < 1", ImGuiSliderFlags_Logarithmic);
 
@@ -29466,34 +29466,34 @@ static void DemoWindowWidgetsDataTypes()
         ImGui::SliderScalar("slider u32 high", ImGuiDataType_U32, &u32_v, &u32_hi_a, &u32_hi_b, "%u");
         ImGui::SliderScalar("slider u32 full", ImGuiDataType_U32, &u32_v, &u32_min, &u32_max, "%u");
         ImGui::SliderScalar("slider s64 low", ImGuiDataType_S64, &s64_v, &s64_zero, &s64_fifty,"%" 
-# 1483 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1483 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "lld"
-# 1483 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1483 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                  );
         ImGui::SliderScalar("slider s64 high", ImGuiDataType_S64, &s64_v, &s64_hi_a, &s64_hi_b, "%" 
-# 1484 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1484 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "lld"
-# 1484 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1484 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                  );
         ImGui::SliderScalar("slider s64 full", ImGuiDataType_S64, &s64_v, &s64_min, &s64_max, "%" 
-# 1485 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1485 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "lld"
-# 1485 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1485 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                  );
         ImGui::SliderScalar("slider u64 low", ImGuiDataType_U64, &u64_v, &u64_zero, &u64_fifty,"%" 
-# 1486 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1486 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "llu" 
-# 1486 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1486 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   " ms");
         ImGui::SliderScalar("slider u64 high", ImGuiDataType_U64, &u64_v, &u64_hi_a, &u64_hi_b, "%" 
-# 1487 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1487 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "llu" 
-# 1487 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1487 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   " ms");
         ImGui::SliderScalar("slider u64 full", ImGuiDataType_U64, &u64_v, &u64_min, &u64_max, "%" 
-# 1488 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1488 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                            "llu" 
-# 1488 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1488 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   " ms");
         ImGui::SliderScalar("slider float low", ImGuiDataType_Float, &f32_v, &f32_zero, &f32_one);
         ImGui::SliderScalar("slider float low log", ImGuiDataType_Float, &f32_v, &f32_zero, &f32_one, "%.10f", ImGuiSliderFlags_Logarithmic);
@@ -29508,14 +29508,14 @@ static void DemoWindowWidgetsDataTypes()
         ImGui::SliderScalar("slider s32 reverse", ImGuiDataType_S32, &s32_v, &s32_fifty, &s32_zero, "%d");
         ImGui::SliderScalar("slider u32 reverse", ImGuiDataType_U32, &u32_v, &u32_fifty, &u32_zero, "%u");
         ImGui::SliderScalar("slider s64 reverse", ImGuiDataType_S64, &s64_v, &s64_fifty, &s64_zero, "%" 
-# 1501 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1501 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                           "lld"
-# 1501 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1501 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                 );
         ImGui::SliderScalar("slider u64 reverse", ImGuiDataType_U64, &u64_v, &u64_fifty, &u64_zero, "%" 
-# 1502 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1502 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                           "llu" 
-# 1502 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1502 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                  " ms");
 
         do { ImGui::DemoMarker("imgui_demo.cpp", 1504, "Widgets/Data Types/Inputs"); } while (0);
@@ -29527,128 +29527,128 @@ static void DemoWindowWidgetsDataTypes()
         ImGui::CheckboxFlags("ImGuiInputTextFlags_ParseEmptyRefVal", &flags, ImGuiInputTextFlags_ParseEmptyRefVal);
         ImGui::CheckboxFlags("ImGuiInputTextFlags_DisplayEmptyRefVal", &flags, ImGuiInputTextFlags_DisplayEmptyRefVal);
         ImGui::InputScalar("input s8", ImGuiDataType_S8, &s8_v, inputs_step ? &s8_one : 
-# 1512 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1512 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1512 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1512 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1512 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1512 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1512 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1512 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%d", flags);
         ImGui::InputScalar("input u8", ImGuiDataType_U8, &u8_v, inputs_step ? &u8_one : 
-# 1513 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1513 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1513 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1513 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1513 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1513 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1513 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1513 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%u", flags);
         ImGui::InputScalar("input s16", ImGuiDataType_S16, &s16_v, inputs_step ? &s16_one : 
-# 1514 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1514 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1514 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1514 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1514 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1514 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1514 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1514 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%d", flags);
         ImGui::InputScalar("input u16", ImGuiDataType_U16, &u16_v, inputs_step ? &u16_one : 
-# 1515 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1515 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1515 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1515 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1515 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1515 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1515 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1515 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%u", flags);
         ImGui::InputScalar("input s32", ImGuiDataType_S32, &s32_v, inputs_step ? &s32_one : 
-# 1516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1516 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1516 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%d", flags);
         ImGui::InputScalar("input s32 hex", ImGuiDataType_S32, &s32_v, inputs_step ? &s32_one : 
-# 1517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1517 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1517 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%04X", flags);
         ImGui::InputScalar("input u32", ImGuiDataType_U32, &u32_v, inputs_step ? &u32_one : 
-# 1518 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1518 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1518 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1518 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1518 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1518 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1518 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1518 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%u", flags);
         ImGui::InputScalar("input u32 hex", ImGuiDataType_U32, &u32_v, inputs_step ? &u32_one : 
-# 1519 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1519 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1519 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1519 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1519 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1519 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1519 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1519 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , "%08X", flags);
         ImGui::InputScalar("input s64", ImGuiDataType_S64, &s64_v, inputs_step ? &s64_one : 
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , 
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1520 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1520 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , flags);
         ImGui::InputScalar("input u64", ImGuiDataType_U64, &u64_v, inputs_step ? &u64_one : 
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , 
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1521 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1521 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , flags);
         ImGui::InputScalar("input float", ImGuiDataType_Float, &f32_v, inputs_step ? &f32_one : 
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , 
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1522 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1522 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , flags);
         ImGui::InputScalar("input double", ImGuiDataType_Double, &f64_v, inputs_step ? &f64_one : 
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                   __null
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                       , 
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                         __null
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                             , 
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 1523 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1523 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , flags);
 
         ImGui::TreePop();
@@ -29738,17 +29738,17 @@ static void DemoWindowWidgetsDragAndDrop()
                     if (const ImGuiPayload* payload = ImGui::AcceptDragDropPayload("DND_DEMO_CELL"))
                     {
                         
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                        (void) ((!!(
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                        payload->DataSize == sizeof(int)
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                        )) || (_assert(
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                        "payload->DataSize == sizeof(int)"
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",1611),0))
-# 1611 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",1611),0))
+# 1611 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   ;
                         int payload_n = *(const int*)payload->Data;
                         if (mode == Mode_Copy)
@@ -29876,15 +29876,15 @@ static void DemoWindowWidgetsDragsAndSliders()
         ImGui::Text("Underlying float value: %f", drag_f);
         ImGui::DragFloat("DragFloat (0 -> 1)", &drag_f, 0.005f, 0.0f, 1.0f, "%.3f", flags);
         ImGui::DragFloat("DragFloat (0 -> +inf)", &drag_f, 0.005f, 0.0f, 3.40282346638528859811704183484516925e+38F
-# 1737 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1737 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                , "%.3f", flags);
         ImGui::DragFloat("DragFloat (-inf -> 1)", &drag_f, 0.005f, -3.40282346638528859811704183484516925e+38F
-# 1738 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1738 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                           , 1.0f, "%.3f", flags);
         ImGui::DragFloat("DragFloat (-inf -> +inf)", &drag_f, 0.005f, -3.40282346638528859811704183484516925e+38F
-# 1739 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1739 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                              , +3.40282346638528859811704183484516925e+38F
-# 1739 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1739 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                        , "%.3f", flags);
 
 
@@ -29935,7 +29935,7 @@ static void DemoWindowWidgetsImages()
             "Below we are displaying the font texture (which is the only texture we have access to in this demo). "
             "Use the 'ImTextureID' type as storage to pass pointers or identifier to your own texture data. "
             "Hover the texture for a zoomed view!");
-# 1806 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1806 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         ImTextureRef my_tex_id = io.Fonts->TexRef;
 
 
@@ -30007,7 +30007,7 @@ static void DemoWindowWidgetsListBoxes()
     if (ImGui::TreeNode("List Boxes"))
     {
         do { ImGui::DemoMarker("imgui_demo.cpp", 1876, "Widgets/List Boxes"); } while (0);
-# 1885 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1885 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         const char* items[] = { "AAAA", "BBBB", "CCCC", "DDDD", "EEEE", "FFFF", "GGGG", "HHHH", "IIII", "JJJJ", "KKKK", "LLLLLLL", "MMMM", "OOOOOOO" };
         static int item_selected_idx = 0;
 
@@ -30037,7 +30037,7 @@ static void DemoWindowWidgetsListBoxes()
 
         ImGui::Text("Full-width:");
         if (ImGui::BeginListBox("##listbox 2", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 1913 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 1913 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                              , 5 * ImGui::GetTextLineHeightWithSpacing())))
         {
             for (int n = 0; n < ((int)(sizeof(items) / sizeof(*(items)))); n++)
@@ -30128,9 +30128,9 @@ static void DemoWindowWidgetsPlotting()
         static float arr[] = { 0.6f, 0.1f, 1.0f, 0.5f, 0.92f, 0.1f, 0.2f };
         ImGui::PlotLines("Frame Times", arr, ((int)(sizeof(arr) / sizeof(*(arr)))));
         ImGui::PlotHistogram("Histogram", arr, ((int)(sizeof(arr) / sizeof(*(arr)))), 0, 
-# 2002 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2002 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                   __null
-# 2002 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2002 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                       , 0.0f, 1.0f, ImVec2(0, 80.0f));
 
 
@@ -30179,22 +30179,22 @@ static void DemoWindowWidgetsPlotting()
         ImGui::SliderInt("Sample count", &display_count, 1, 400);
         float (*func)(void*, int) = (func_type == 0) ? Funcs::Sin : Funcs::Saw;
         ImGui::PlotLines("Lines##2", func, 
-# 2049 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2049 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                           __null
-# 2049 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2049 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                               , display_count, 0, 
-# 2049 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2049 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                   __null
-# 2049 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2049 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                       , -1.0f, 1.0f, ImVec2(0, 80));
         ImGui::PlotHistogram("Histogram##2", func, 
-# 2050 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2050 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                   __null
-# 2050 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2050 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                       , display_count, 0, 
-# 2050 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2050 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                           __null
-# 2050 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2050 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                               , -1.0f, 1.0f, ImVec2(0, 80));
 
         ImGui::TreePop();
@@ -30554,9 +30554,9 @@ static void DemoWindowWidgetsSelectables()
 
             const float time = (float)ImGui::GetTime();
             const bool winning_state = memchr(selected, 0, sizeof(selected)) == 
-# 2408 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 2408 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                __null
-# 2408 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2408 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                    ;
             if (winning_state)
                 ImGui::PushStyleVar(ImGuiStyleVar_SelectableTextAlign, ImVec2(0.5f + 0.5f * cosf(time * 2.0f), 0.5f + 0.5f * sinf(time * 3.0f)));
@@ -30612,7 +30612,7 @@ static void DemoWindowWidgetsSelectables()
         ImGui::TreePop();
     }
 }
-# 2471 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2471 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 static const char* ExampleNames[] =
 {
     "Artichoke", "Arugula", "Asparagus", "Avocado", "Bamboo Shoots", "Bean Sprouts", "Beans", "Beet", "Belgian Endive", "Bell Pepper",
@@ -30693,17 +30693,17 @@ struct ExampleDualListBox
     void MoveAll(int src, int dst)
     {
         
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        (src == 0 && dst == 1) || (src == 1 && dst == 0)
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "(src == 0 && dst == 1) || (src == 1 && dst == 0)"
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",2550),0))
-# 2550 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",2550),0))
+# 2550 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   ;
         for (ImGuiID item_id : Items[src])
             Items[dst].push_back(item_id);
@@ -30777,12 +30777,12 @@ struct ExampleDualListBox
                 {
 
                     ImGui::SetNextWindowSizeConstraints(ImVec2(0.0f, ImGui::GetFrameHeightWithSpacing() * 4), ImVec2(3.40282346638528859811704183484516925e+38F
-# 2622 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2622 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                            , 3.40282346638528859811704183484516925e+38F
-# 2622 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2622 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                     ));
                     child_visible = ImGui::BeginChild("0", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2623 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2623 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                          , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY);
                     child_height_0 = ImGui::GetWindowSize().y;
                 }
@@ -30790,7 +30790,7 @@ struct ExampleDualListBox
                 {
 
                     child_visible = ImGui::BeginChild("1", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2629 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2629 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                          , child_height_0), ImGuiChildFlags_FrameStyle);
                 }
                 if (child_visible)
@@ -30842,7 +30842,7 @@ struct ExampleDualListBox
                 MoveAll(request_move_all, request_move_all ^ 1);
             if (request_move_selected != -1)
                 MoveSelected(request_move_selected, request_move_selected ^ 1);
-# 2691 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2691 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             ImGui::EndTable();
         }
     }
@@ -30917,7 +30917,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
 
 
             if (ImGui::BeginChild("##Basket", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2764 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2764 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                             , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY))
             {
                 ImGuiMultiSelectFlags flags = ImGuiMultiSelectFlags_ClearOnEscape | ImGuiMultiSelectFlags_BoxSelect1d;
@@ -30953,7 +30953,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             const int ITEMS_COUNT = 10000;
             ImGui::Text("Selection: %d/%d", selection.Size, ITEMS_COUNT);
             if (ImGui::BeginChild("##Basket", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2798 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2798 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                             , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY))
             {
                 ImGuiMultiSelectFlags flags = ImGuiMultiSelectFlags_ClearOnEscape | ImGuiMultiSelectFlags_BoxSelect1d;
@@ -30982,7 +30982,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             ImGui::EndChild();
             ImGui::TreePop();
         }
-# 2834 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2834 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         if (ImGui::TreeNode("Multi-Select (with deletion)"))
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 2836, "Widgets/Selection State/Multi-Select (with deletion)"); } while (0);
@@ -31012,7 +31012,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             ImGui::SetNextWindowContentSize(ImVec2(0.0f, items.Size * items_height));
 
             if (ImGui::BeginChild("##Basket", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2862 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2862 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                             , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY))
             {
                 ImGuiMultiSelectFlags flags = ImGuiMultiSelectFlags_ClearOnEscape | ImGuiMultiSelectFlags_BoxSelect1d;
@@ -31125,7 +31125,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             ImGui::CheckboxFlags("ImGuiMultiSelectFlags_BoxSelect2d", &flags, ImGuiMultiSelectFlags_BoxSelect2d);
 
             if (ImGui::BeginChild("##Basket", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 2973 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 2973 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                             , ImGui::GetFontSize() * 20), ImGuiChildFlags_Borders | ImGuiChildFlags_ResizeY))
             {
                 ImGuiMultiSelectIO* ms_io = ImGui::BeginMultiSelect(flags, -1, ((int)(sizeof(items) / sizeof(*(items)))));
@@ -31200,7 +31200,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             ImGui::Text("(also access from 'Examples->Assets Browser' in menu)");
             ImGui::TreePop();
         }
-# 3058 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3058 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         if (ImGui::TreeNode("Multi-Select (trees)"))
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 3060, "Widgets/Selection State/Multi-Select (trees)"); } while (0);
@@ -31272,9 +31272,9 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
                             ExampleTreeNode* first_node = (ExampleTreeNode*)(intptr_t)req.RangeFirstItem;
                             ExampleTreeNode* last_node = (ExampleTreeNode*)(intptr_t)req.RangeLastItem;
                             for (ExampleTreeNode* node = first_node; node != 
-# 3128 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3128 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                             __null
-# 3128 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3128 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                 ; node = TreeGetNextNodeInVisibleOrder(node, last_node))
                                 selection->SetItemSelected((ImGuiID)node->UID, req.Selected);
                         }
@@ -31284,28 +31284,28 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
                 static void TreeSetAllInOpenNodes(ExampleTreeNode* node, ImGuiSelectionBasicStorage* selection, bool selected)
                 {
                     if (node->Parent != 
-# 3136 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3136 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                        __null
-# 3136 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3136 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                            )
                         selection->SetItemSelected((ImGuiID)node->UID, selected);
                     if (node->Parent == 
-# 3138 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3138 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                        __null 
-# 3138 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3138 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                             || ImGui::TreeNodeGetOpen((ImGuiID)node->UID))
                         for (ExampleTreeNode* child : node->Childs)
                             TreeSetAllInOpenNodes(child, selection, selected);
                 }
-# 3151 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3151 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                 static ExampleTreeNode* TreeGetNextNodeInVisibleOrder(ExampleTreeNode* curr_node, ExampleTreeNode* last_node)
                 {
 
                     if (curr_node == last_node)
                         return 
-# 3155 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3155 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                               __null
-# 3155 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3155 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                   ;
 
 
@@ -31314,9 +31314,9 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
 
 
                     while (curr_node->Parent != 
-# 3162 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3162 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 3162 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3162 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    )
                     {
                         if (curr_node->IndexInParent + 1 < curr_node->Parent->Childs.Size)
@@ -31324,9 +31324,9 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
                         curr_node = curr_node->Parent;
                     }
                     return 
-# 3168 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3168 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                           __null
-# 3168 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3168 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                               ;
                 }
 
@@ -31334,15 +31334,15 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
 
             static ImGuiSelectionBasicStorage selection;
             if (demo_data->DemoTree == 
-# 3174 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3174 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                       __null
-# 3174 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3174 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                           )
                 demo_data->DemoTree = ExampleTree_CreateDemoTree();
             ImGui::Text("Selection size: %d", selection.Size);
 
             if (ImGui::BeginChild("##Tree", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 3178 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3178 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                           , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY))
             {
                 ExampleTreeNode* tree = demo_data->DemoTree;
@@ -31358,7 +31358,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
 
             ImGui::TreePop();
         }
-# 3201 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3201 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         if (ImGui::TreeNode("Multi-Select (advanced)"))
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 3203, "Widgets/Selection State/Multi-Select (advanced)"); } while (0);
@@ -31421,7 +31421,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
             const float items_height = (widget_type == WidgetType_TreeNode) ? ImGui::GetTextLineHeight() : ImGui::GetTextLineHeightWithSpacing();
             ImGui::SetNextWindowContentSize(ImVec2(0.0f, items.Size * items_height));
             if (ImGui::BeginChild("##Basket", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 3262 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3262 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                             , ImGui::GetFontSize() * 20), ImGuiChildFlags_FrameStyle | ImGuiChildFlags_ResizeY))
             {
                 ImVec2 color_button_sz(ImGui::GetFontSize(), ImGui::GetFontSize());
@@ -31510,16 +31510,16 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
 
 
                             if (ImGui::GetDragDropPayload() == 
-# 3349 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3349 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                               __null
-# 3349 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3349 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   )
                             {
                                 ImVector<int> payload_items;
                                 void* it = 
-# 3352 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3352 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                           __null
-# 3352 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3352 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                               ;
                                 ImGuiID id = 0;
                                 if (!item_is_selected)
@@ -31562,7 +31562,7 @@ static void DemoWindowWidgetsSelectionAndMultiSelect(ImGuiDemoWindowData* demo_d
                         {
                             ImGui::TableNextColumn();
                             ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 3393 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3393 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                            );
                             ImGui::PushStyleVar(ImGuiStyleVar_FramePadding, ImVec2(0, 0));
                             ImGui::InputText("##NoLabel", (char*)(void*)item_category, strlen(item_category), ImGuiInputTextFlags_ReadOnly);
@@ -31789,9 +31789,9 @@ static void DemoWindowWidgetsText()
             ImGui::SliderFloat("custom_size", &custom_size, 10.0f, 100.0f, "%.0f");
             ImGui::Text("ImGui::PushFont(nullptr, custom_size);");
             ImGui::PushFont(
-# 3618 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3618 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                            __null
-# 3618 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3618 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                , custom_size);
             ImGui::Text("FontSize = %.2f (== %.2f * global_scale)", ImGui::GetFontSize(), custom_size);
             ImGui::PopFont();
@@ -31801,9 +31801,9 @@ static void DemoWindowWidgetsText()
             ImGui::SliderFloat("custom_scale", &custom_scale, 0.5f, 4.0f, "%.2f");
             ImGui::Text("ImGui::PushFont(nullptr, style.FontSizeBase * custom_scale);");
             ImGui::PushFont(
-# 3626 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3626 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                            __null
-# 3626 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3626 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                , style.FontSizeBase * custom_scale);
             ImGui::Text("FontSize = %.2f (== style.FontSizeBase * %.2f * global_scale)", ImGui::GetFontSize(), custom_scale);
             ImGui::PopFont();
@@ -31812,9 +31812,9 @@ static void DemoWindowWidgetsText()
             for (float scaling = 0.5f; scaling <= 4.0f; scaling += 0.5f)
             {
                 ImGui::PushFont(
-# 3633 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 3633 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                __null
-# 3633 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3633 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                    , style.FontSizeBase * scaling);
                 ImGui::Text("FontSize = %.2f (== style.FontSizeBase * %.2f * global_scale)", ImGui::GetFontSize(), scaling);
                 ImGui::PopFont();
@@ -31860,7 +31860,7 @@ static void DemoWindowWidgetsText()
         if (ImGui::TreeNode("UTF-8 Text"))
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 3677, "Widgets/Text/UTF-8 Text"); } while (0);
-# 3688 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3688 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             ImGui::TextWrapped(
                 "CJK text will only appear if the font was loaded with the appropriate CJK character ranges. "
                 "Call io.Fonts->AddFontFromFileTTF() manually to load extra character ranges. "
@@ -31942,7 +31942,7 @@ static void DemoWindowWidgetsTextInput()
             ImGui::SameLine(); HelpMarker("When _AllowTabInput is set, passing through the widget with Tabbing doesn't automatically activate it, in order to also cycling through subsequent widgets.");
             ImGui::CheckboxFlags("ImGuiInputTextFlags_CtrlEnterForNewLine", &flags, ImGuiInputTextFlags_CtrlEnterForNewLine);
             ImGui::InputTextMultiline("##source", text, ((int)(sizeof(text) / sizeof(*(text)))), ImVec2(-1.17549435082228750796873653722224568e-38F
-# 3768 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3768 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                         , ImGui::GetTextLineHeight() * 16), flags);
             ImGui::TreePop();
         }
@@ -32069,17 +32069,17 @@ static void DemoWindowWidgetsTextInput()
                     {
                         ImVector<char>* my_str = (ImVector<char>*)data->UserData;
                         
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                        (void) ((!!(
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                        my_str->begin() == data->Buf
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                        )) || (_assert(
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                        "my_str->begin() == data->Buf"
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",3893),0))
-# 3893 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",3893),0))
+# 3893 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                               ;
                         my_str->resize(data->BufSize);
                         data->Buf = my_str->begin();
@@ -32092,17 +32092,17 @@ static void DemoWindowWidgetsTextInput()
                 static bool MyInputTextMultiline(const char* label, ImVector<char>* my_str, const ImVec2& size = ImVec2(0, 0), ImGuiInputTextFlags flags = 0)
                 {
                     
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                    (void) ((!!(
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                    (flags & ImGuiInputTextFlags_CallbackResize) == 0
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                    )) || (_assert(
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                    "(flags & ImGuiInputTextFlags_CallbackResize) == 0"
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                   ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",3904),0))
-# 3904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                   ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",3904),0))
+# 3904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                ;
                     return ImGui::InputTextMultiline(label, my_str->begin(), (size_t)my_str->size(), size, flags | ImGuiInputTextFlags_CallbackResize, Funcs::MyResizeCallback, (void*)my_str);
                 }
@@ -32118,7 +32118,7 @@ static void DemoWindowWidgetsTextInput()
             if (my_str.empty())
                 my_str.push_back(0);
             Funcs::MyInputTextMultiline("##MyStr", &my_str, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 3918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                           , ImGui::GetTextLineHeight() * 16), flags);
             ImGui::Text("Data: %p\nSize: %d\nCapacity: %d", (void*)my_str.begin(), my_str.size(), my_str.capacity());
             ImGui::TreePop();
@@ -32162,13 +32162,13 @@ static void DemoWindowWidgetsTooltips()
         do { ImGui::DemoMarker("imgui_demo.cpp", 3958, "Widgets/Tooltips"); } while (0);
 
         ImGui::SeparatorText("General");
-# 3969 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3969 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         HelpMarker(
             "Tooltip are typically created by using a IsItemHovered() + SetTooltip() sequence.\n\n"
             "We provide a helper SetItemTooltip() function to perform the two with standards flags.");
 
         ImVec2 sz = ImVec2(-1.17549435082228750796873653722224568e-38F
-# 3973 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 3973 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                   , 0.0f);
 
         ImGui::Button("Basic", sz);
@@ -32374,9 +32374,9 @@ static void DemoWindowWidgetsTreeNodes()
                     if (test_drag_and_drop && ImGui::BeginDragDropSource())
                     {
                         ImGui::SetDragDropPayload("_TREENODE", 
-# 4177 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 4177 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                               __null
-# 4177 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4177 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   , 0);
                         ImGui::Text("This is a drag and drop source");
                         ImGui::EndDragDropSource();
@@ -32407,9 +32407,9 @@ static void DemoWindowWidgetsTreeNodes()
                     if (test_drag_and_drop && ImGui::BeginDragDropSource())
                     {
                         ImGui::SetDragDropPayload("_TREENODE", 
-# 4206 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 4206 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                               __null
-# 4206 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4206 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   , 0);
                         ImGui::Text("This is a drag and drop source");
                         ImGui::EndDragDropSource();
@@ -32615,7 +32615,7 @@ static void DemoWindowLayout()
                     sprintf(buf, "%03d", i);
                     ImGui::TableNextColumn();
                     ImGui::Button(buf, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 4410 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4410 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                      , 0.0f));
                 }
                 ImGui::EndTable();
@@ -32633,7 +32633,7 @@ static void DemoWindowLayout()
 
             ImGui::PushStyleColor(ImGuiCol_ChildBg, ImGui::GetStyleColorVec4(ImGuiCol_FrameBg));
             if (ImGui::BeginChild("ResizableChild", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 4426 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4426 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   , ImGui::GetTextLineHeightWithSpacing() * 8), ImGuiChildFlags_Borders | ImGuiChildFlags_ResizeY))
                 for (int n = 0; n < 10; n++)
                     ImGui::Text("Line %04d", n);
@@ -32652,10 +32652,10 @@ static void DemoWindowLayout()
             ImGui::DragInt("Max Height (in Lines)", &max_height_in_lines, 0.2f);
 
             ImGui::SetNextWindowSizeConstraints(ImVec2(0.0f, ImGui::GetTextLineHeightWithSpacing() * 1), ImVec2(3.40282346638528859811704183484516925e+38F
-# 4443 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4443 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                       , ImGui::GetTextLineHeightWithSpacing() * max_height_in_lines));
             if (ImGui::BeginChild("ConstrainedChild", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 4444 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4444 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                     , 0.0f), ImGuiChildFlags_Borders | ImGuiChildFlags_AutoResizeY))
                 for (int n = 0; n < draw_lines; n++)
                     ImGui::Text("Line %04d", n);
@@ -32663,7 +32663,7 @@ static void DemoWindowLayout()
         }
 
         ImGui::SeparatorText("Misc/Advanced");
-# 4459 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4459 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         {
             static int offset_x = 0;
             static bool override_bg_color = true;
@@ -32776,7 +32776,7 @@ static void DemoWindowLayout()
         ImGui::Text("SetNextItemWidth/PushItemWidth(-FLT_MIN)");
         ImGui::SameLine(); HelpMarker("Align to right edge");
         ImGui::PushItemWidth(-1.17549435082228750796873653722224568e-38F
-# 4570 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4570 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                     );
         ImGui::DragFloat("##float6a", &f);
         if (show_indented_items)
@@ -32910,9 +32910,9 @@ static void DemoWindowLayout()
         ImVec2 size = ImGui::GetItemRectSize();
         const float values[5] = { 0.5f, 0.20f, 0.80f, 0.60f, 0.25f };
         ImGui::PlotHistogram("##values", values, ((int)(sizeof(values) / sizeof(*(values)))), 0, 
-# 4702 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 4702 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                        __null
-# 4702 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4702 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                            , 0.0f, 1.0f, size);
 
         ImGui::Button("ACTION", ImVec2((size.x - ImGui::GetStyle().ItemSpacing.x) * 0.5f, size.y));
@@ -33082,13 +33082,13 @@ static void DemoWindowLayout()
         ImGui::Checkbox("Track", &enable_track);
 
         bool scroll_to_off = ImGui::DragFloat("##off", &scroll_to_off_px, 1.00f, 0, 3.40282346638528859811704183484516925e+38F
-# 4870 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4870 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                           , "+%.0f px");
         ImGui::SameLine();
         scroll_to_off |= ImGui::Button("Scroll Offset");
 
         bool scroll_to_pos = ImGui::DragFloat("##pos", &scroll_to_pos_px, 1.00f, -10, 3.40282346638528859811704183484516925e+38F
-# 4874 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 4874 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                             , "X/Y = %.0f px");
         ImGui::SameLine();
         scroll_to_pos |= ImGui::Button("Scroll To Pos");
@@ -33413,9 +33413,9 @@ static void DemoWindowLayout()
                 ImVec4 clip_rect(p0.x, p0.y, p1.x, p1.y);
                 draw_list->AddRectFilled(p0, p1, (((ImU32)(255)<<24) | ((ImU32)(120)<<16) | ((ImU32)(90)<<8) | ((ImU32)(90)<<0)));
                 draw_list->AddText(ImGui::GetFont(), ImGui::GetFontSize(), text_pos, (((ImU32)(255)<<24) | ((ImU32)(255)<<16) | ((ImU32)(255)<<8) | ((ImU32)(255)<<0)), text_str, 
-# 5197 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 5197 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                                                               __null
-# 5197 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5197 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   , 0.0f, &clip_rect);
                 break;
             }
@@ -33464,7 +33464,7 @@ static void DemoWindowPopups()
 {
     if (!ImGui::CollapsingHeader("Popups & Modal windows"))
         return;
-# 5264 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5264 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     if (ImGui::TreeNode("Popups"))
     {
         do { ImGui::DemoMarker("imgui_demo.cpp", 5266, "Popups/Popups"); } while (0);
@@ -33562,7 +33562,7 @@ static void DemoWindowPopups()
     {
         do { ImGui::DemoMarker("imgui_demo.cpp", 5359, "Popups/Context menus"); } while (0);
         HelpMarker("\"Context\" functions are simple helpers to associate a Popup to a given Item or Window identifier.");
-# 5374 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5374 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         {
             const char* names[5] = { "Label1", "Label2", "Label3", "Label4", "Label5" };
             static int selected = -1;
@@ -33594,7 +33594,7 @@ static void DemoWindowPopups()
                 if (ImGui::Selectable("Set to zero")) value = 0.0f;
                 if (ImGui::Selectable("Set to PI")) value = 3.1415f;
                 ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 5404 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5404 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                );
                 ImGui::DragFloat("##Value", &value, 0.1f, 0.0f, 0.0f);
                 ImGui::EndPopup();
@@ -33648,9 +33648,9 @@ static void DemoWindowPopups()
         ImGui::SetNextWindowPos(center, ImGuiCond_Appearing, ImVec2(0.5f, 0.5f));
 
         if (ImGui::BeginPopupModal("Delete?", 
-# 5456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 5456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                              __null
-# 5456 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5456 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                  , ImGuiWindowFlags_AlwaysAutoResize))
         {
             ImGui::Text("All those beautiful files will be deleted.\nThis operation cannot be undone!");
@@ -33674,9 +33674,9 @@ static void DemoWindowPopups()
         if (ImGui::Button("Stacked modals.."))
             ImGui::OpenPopup("Stacked 1");
         if (ImGui::BeginPopupModal("Stacked 1", 
-# 5478 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 5478 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 5478 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5478 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , ImGuiWindowFlags_MenuBar))
         {
             if (ImGui::BeginMenuBar())
@@ -33759,7 +33759,7 @@ struct MyItem
     int ID;
     const char* Name;
     int Quantity;
-# 5568 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5568 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     static const ImGuiTableSortSpecs* s_current_sort_specs;
 
     static void SortWithSortSpecs(ImGuiTableSortSpecs* sort_specs, MyItem* items, int items_count)
@@ -33768,9 +33768,9 @@ struct MyItem
         if (items_count > 1)
             qsort(items, (size_t)items_count, sizeof(items[0]), MyItem::CompareWithSortSpecs);
         s_current_sort_specs = 
-# 5575 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 5575 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                               __null
-# 5575 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5575 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                   ;
     }
 
@@ -33792,17 +33792,17 @@ struct MyItem
             case MyItemColumnID_Quantity: delta = (a->Quantity - b->Quantity); break;
             case MyItemColumnID_Description: delta = (strcmp(a->Name, b->Name)); break;
             default: 
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                     (void) ((!!(
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                     0
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                     )) || (_assert(
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                     "0"
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                    ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",5595),0))
-# 5595 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                    ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",5595),0))
+# 5595 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                 ; break;
             }
             if (delta > 0)
@@ -33818,9 +33818,9 @@ struct MyItem
     }
 };
 const ImGuiTableSortSpecs* MyItem::s_current_sort_specs = 
-# 5609 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 5609 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                          __null
-# 5609 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5609 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                              ;
 }
 
@@ -33944,7 +33944,7 @@ static void DemoWindowTables()
     ImGui::Separator();
     if (disable_indent)
         ImGui::PushStyleVar(ImGuiStyleVar_IndentSpacing, 0.0f);
-# 5744 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5744 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     if (open_action != -1)
         ImGui::SetNextItemOpen(open_action != 0);
     if (ImGui::TreeNode("Basic"))
@@ -34072,7 +34072,7 @@ static void DemoWindowTables()
                         ImGui::TextUnformatted(buf);
                     else if (contents_type == CT_FillButton)
                         ImGui::Button(buf, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 5870 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 5870 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                          , 0.0f));
                 }
             }
@@ -34313,7 +34313,7 @@ static void DemoWindowTables()
                         char buf[32];
                         sprintf(buf, "Hello %d,%d", column, row);
                         ImGui::Button(buf, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 6109 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6109 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                          , 0.0f));
                     }
 
@@ -34355,7 +34355,7 @@ static void DemoWindowTables()
                 if (init)
                     strcpy(text_bufs[cell], "edit me");
                 ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 6149 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6149 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                );
                 ImGui::PushID(cell);
                 ImGui::InputText("##cell", text_bufs[cell], ((int)(sizeof(text_bufs[cell]) / sizeof(*(text_bufs[cell])))));
@@ -34471,10 +34471,10 @@ static void DemoWindowTables()
                 case CT_ShowWidth: ImGui::Text("W: %.1f", ImGui::GetContentRegionAvail().x); break;
                 case CT_Button: ImGui::Button(label); break;
                 case CT_FillButton: ImGui::Button(label, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 6263 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6263 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                        , 0.0f)); break;
                 case CT_InputText: ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 6264 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6264 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                    ); ImGui::InputText("##", text_buf, ((int)(sizeof(text_buf) / sizeof(*(text_buf))))); break;
                 }
                 ImGui::PopID();
@@ -34550,15 +34550,15 @@ static void DemoWindowTables()
         ImGui::CheckboxFlags("ImGuiTableFlags_ScrollY", &flags, ImGuiTableFlags_ScrollY);
         ImGui::SetNextItemWidth(ImGui::GetFrameHeight());
         ImGui::DragInt("freeze_cols", &freeze_cols, 0.2f, 0, 9, 
-# 6338 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 6338 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                __null
-# 6338 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6338 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                    , ImGuiSliderFlags_NoInput);
         ImGui::SetNextItemWidth(ImGui::GetFrameHeight());
         ImGui::DragInt("freeze_rows", &freeze_rows, 0.2f, 0, 9, 
-# 6340 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 6340 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                __null
-# 6340 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6340 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                    , ImGuiSliderFlags_NoInput);
         PopStyleCompact();
 
@@ -34613,7 +34613,7 @@ static void DemoWindowTables()
         ImGui::PushItemWidth(TEXT_BASE_WIDTH * 30);
         ImGui::CheckboxFlags("ImGuiTableFlags_ScrollX", &flags2, ImGuiTableFlags_ScrollX);
         ImGui::DragFloat("inner_width", &inner_width, 1.0f, 0.0f, 3.40282346638528859811704183484516925e+38F
-# 6393 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6393 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                         , "%.1f");
         ImGui::PopItemWidth();
         ImGui::PopID();
@@ -34970,43 +34970,43 @@ static void DemoWindowTables()
         ImGui::Combo("row bg target", (int*)&row_bg_target, "RowBg0\0RowBg1\0"); ImGui::SameLine(); HelpMarker("Target RowBg0 to override the alternating odd/even colors,\nTarget RowBg1 to blend with them.");
         ImGui::Combo("cell bg type", (int*)&cell_bg_type, "None\0Blue\0"); ImGui::SameLine(); HelpMarker("We are colorizing cells to B1->C2 here.");
         
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        row_bg_type >= 0 && row_bg_type <= 2
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "row_bg_type >= 0 && row_bg_type <= 2"
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",6748),0))
-# 6748 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",6748),0))
+# 6748 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                       ;
         
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        row_bg_target >= 0 && row_bg_target <= 1
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "row_bg_target >= 0 && row_bg_target <= 1"
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",6749),0))
-# 6749 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",6749),0))
+# 6749 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                           ;
         
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        cell_bg_type >= 0 && cell_bg_type <= 1
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "cell_bg_type >= 0 && cell_bg_type <= 1"
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",6750),0))
-# 6750 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",6750),0))
+# 6750 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                         ;
         PopStyleCompact();
 
@@ -35162,7 +35162,7 @@ static void DemoWindowTables()
                     ImGui::PushItemWidth(-ImGui::GetContentRegionAvail().x * 0.5f);
                     ImGui::TableSetColumnIndex(2);
                     ImGui::PushItemWidth(-1.17549435082228750796873653722224568e-38F
-# 6904 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 6904 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                 );
                 }
 
@@ -35633,17 +35633,17 @@ static void DemoWindowTables()
                 ImGui::SameLine();
                 ImGui::SetNextItemWidth(ImGui::GetFrameHeight());
                 ImGui::DragInt("freeze_cols", &freeze_cols, 0.2f, 0, 9, 
-# 7373 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 7373 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                        __null
-# 7373 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7373 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                            , ImGuiSliderFlags_NoInput);
                 ImGui::CheckboxFlags("ImGuiTableFlags_ScrollY", &flags, ImGuiTableFlags_ScrollY);
                 ImGui::SameLine();
                 ImGui::SetNextItemWidth(ImGui::GetFrameHeight());
                 ImGui::DragInt("freeze_rows", &freeze_rows, 0.2f, 0, 9, 
-# 7377 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 7377 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                        __null
-# 7377 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7377 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                            , ImGuiSliderFlags_NoInput);
                 ImGui::TreePop();
             }
@@ -35683,11 +35683,11 @@ static void DemoWindowTables()
 
 
                 ImGui::DragFloat("inner_width (when ScrollX active)", &inner_width_with_scroll, 1.0f, 0.0f, 3.40282346638528859811704183484516925e+38F
-# 7415 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7415 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   );
 
                 ImGui::DragFloat("row_min_height", &row_min_height, 1.0f, 0.0f, 3.40282346638528859811704183484516925e+38F
-# 7417 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7417 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       );
                 ImGui::SameLine(); HelpMarker("Specify height of the Selectable item.");
 
@@ -35724,9 +35724,9 @@ static void DemoWindowTables()
         const int parent_draw_list_draw_cmd_count = parent_draw_list->CmdBuffer.Size;
         ImVec2 table_scroll_cur, table_scroll_max;
         const ImDrawList* table_draw_list = 
-# 7452 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 7452 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                            __null
-# 7452 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7452 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                ;
 
 
@@ -35800,7 +35800,7 @@ static void DemoWindowTables()
                         ImGui::SmallButton(label);
                     else if (contents_type == CT_FillButton)
                         ImGui::Button(label, ImVec2(-1.17549435082228750796873653722224568e-38F
-# 7524 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7524 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                            , 0.0f));
                     else if (contents_type == CT_Selectable || contents_type == CT_SelectableSpanRow)
                     {
@@ -35957,9 +35957,9 @@ static void DemoWindowColumns()
         ImGui::SameLine();
         ImGui::Checkbox("vertical", &v_borders);
         ImGui::Columns(columns_count, 
-# 7679 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 7679 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                      __null
-# 7679 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7679 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                          , v_borders);
         for (int i = 0; i < columns_count * lines_count; i++)
         {
@@ -35972,7 +35972,7 @@ static void DemoWindowColumns()
             ImGui::Text("Offset %.2f", ImGui::GetColumnOffset());
             ImGui::Text("Long text that is likely to clip");
             ImGui::Button("Button", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 7690 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7690 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                   , 0.0f));
             ImGui::PopID();
             ImGui::NextColumn();
@@ -36188,7 +36188,7 @@ static void DemoWindowInputs()
             }
             ImGui::TreePop();
         }
-# 7916 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7916 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         if (ImGui::TreeNode("Shortcuts"))
         {
             do { ImGui::DemoMarker("imgui_demo.cpp", 7918, "Inputs & Focus/Shortcuts"); } while (0);
@@ -36234,7 +36234,7 @@ static void DemoWindowInputs()
             ImGui::PushStyleColor(ImGuiCol_ChildBg, ImVec4(1.0f, 0.0f, 1.0f, 0.1f));
 
             ImGui::BeginChild("WindowA", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 7960 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7960 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                        , line_height * 14), true);
             ImGui::Text("Press Ctrl+A and see who receives it!");
             ImGui::Separator();
@@ -36242,9 +36242,9 @@ static void DemoWindowInputs()
 
             ImGui::Text("(in WindowA)");
             ImGui::Text("IsWindowFocused: %d, Shortcut: %s", ImGui::IsWindowFocused(), ImGui::Shortcut(key_chord, flags) ? "PRESSED" : "...");
-# 7978 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7978 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             ImGui::BeginChild("ChildD", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 7978 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7978 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                       , line_height * 4), true);
             ImGui::Text("(in ChildD: not using same Shortcut)");
             ImGui::Text("IsWindowFocused: %d", ImGui::IsWindowFocused());
@@ -36252,7 +36252,7 @@ static void DemoWindowInputs()
 
 
             ImGui::BeginChild("ChildE", ImVec2(-1.17549435082228750796873653722224568e-38F
-# 7984 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 7984 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                       , line_height * 4), true);
             ImGui::Text("(in ChildE: using same Shortcut)");
             ImGui::Text("IsWindowFocused: %d, Shortcut: %s", ImGui::IsWindowFocused(), ImGui::Shortcut(key_chord, flags) ? "PRESSED" : "...");
@@ -36282,17 +36282,17 @@ static void DemoWindowInputs()
             do { ImGui::DemoMarker("imgui_demo.cpp", 8010, "Inputs & Focus/Mouse Cursors"); } while (0);
             const char* mouse_cursors_names[] = { "Arrow", "TextInput", "ResizeAll", "ResizeNS", "ResizeEW", "ResizeNESW", "ResizeNWSE", "Hand", "Wait", "Progress", "NotAllowed" };
             
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
            (void) ((!!(
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
            ((int)(sizeof(mouse_cursors_names) / sizeof(*(mouse_cursors_names)))) == ImGuiMouseCursor_COUNT
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
            )) || (_assert(
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
            "((int)(sizeof(mouse_cursors_names) / sizeof(*(mouse_cursors_names)))) == ImGuiMouseCursor_COUNT"
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-           ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",8012),0))
-# 8012 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+           ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",8012),0))
+# 8012 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                ;
 
             ImGuiMouseCursor current = ImGui::GetMouseCursor();
@@ -36460,12 +36460,12 @@ void ImGui::ShowAboutWindow(bool* p_open)
         ImGui::Separator();
         ImGui::Text("sizeof(size_t): %d, sizeof(ImDrawIdx): %d, sizeof(ImDrawVert): %d", (int)sizeof(size_t), (int)sizeof(ImDrawIdx), (int)sizeof(ImDrawVert));
         ImGui::Text("define: __cplusplus=%d", (int)202002L);
-# 8216 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8216 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         ImGui::Text("define: _WIN32");
 
 
         ImGui::Text("define: _WIN64");
-# 8234 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8234 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         ImGui::Text("define: __MINGW32__");
 
 
@@ -36473,25 +36473,25 @@ void ImGui::ShowAboutWindow(bool* p_open)
 
 
         ImGui::Text("define: __GNUC__=%d", (int)15);
-# 8260 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8260 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
         int assert_runs_expression = 0;
         
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        ++assert_runs_expression
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "++assert_runs_expression"
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",8261),0))
-# 8261 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",8261),0))
+# 8261 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                           ;
         int assert_expand_len = (int)strlen(
-# 8262 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                                           "((void) ((!!(true)) || (_assert(\"true\",\"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp\",8262),0)))"
-# 8262 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8262 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                                           "((void) ((!!(true)) || (_assert(\"true\",\"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp\",8262),0)))"
+# 8262 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                           );
         bool assert_maybe_disabled = (!assert_runs_expression || assert_expand_len <= 16);
         ImGui::Text("IM_ASSERT: runs expression: %s. expand size: %s%s",
@@ -36548,7 +36548,7 @@ void ImGui::ShowAboutWindow(bool* p_open)
     }
     ImGui::End();
 }
-# 8327 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8327 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 bool ImGui::ShowStyleSelector(const char* label)
 {
 
@@ -36599,16 +36599,16 @@ void ImGui::ShowStyleEditor(ImGuiStyle* ref)
 
     static bool init = true;
     if (init && ref == 
-# 8376 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8376 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                       __null
-# 8376 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8376 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                           )
         ref_saved_style = style;
     init = false;
     if (ref == 
-# 8379 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8379 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
               __null
-# 8379 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8379 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                   )
         ref = &ref_saved_style;
 
@@ -36805,9 +36805,9 @@ void ImGui::ShowStyleEditor(ImGuiStyle* ref)
                 "Right-click to open edit options menu.");
 
             SetNextWindowSizeConstraints(ImVec2(0.0f, GetTextLineHeightWithSpacing() * 10), ImVec2(3.40282346638528859811704183484516925e+38F
-# 8574 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8574 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                          , 3.40282346638528859811704183484516925e+38F
-# 8574 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8574 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                   ));
             BeginChild("##colors", ImVec2(0, 0), ImGuiChildFlags_Borders | ImGuiChildFlags_NavFlattened, ImGuiWindowFlags_AlwaysVerticalScrollbar | ImGuiWindowFlags_AlwaysHorizontalScrollbar);
             PushItemWidth(GetFontSize() * -12);
@@ -36847,7 +36847,7 @@ void ImGui::ShowStyleEditor(ImGuiStyle* ref)
             ImGuiIO& io = GetIO();
             ImFontAtlas* atlas = io.Fonts;
             ShowFontAtlas(atlas);
-# 8633 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8633 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             EndTabItem();
         }
 
@@ -36956,7 +36956,7 @@ void ImGui::ShowUserGuide()
     BulletText("Alt to jump to the menu layer of a window.");
     Unindent();
 }
-# 8753 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8753 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 static void ShowExampleAppMainMenuBar()
 {
     if (ImGui::BeginMainMenuBar())
@@ -36988,9 +36988,9 @@ static void ShowExampleMenuFile()
 {
     do { ImGui::DemoMarker("imgui_demo.cpp", 8782, "Examples/Menu"); } while (0);
     ImGui::MenuItem("(demo menu)", 
-# 8783 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8783 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                   __null
-# 8783 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8783 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                       , false, false);
     if (ImGui::MenuItem("New")) {}
     if (ImGui::MenuItem("Open", "Ctrl+O")) {}
@@ -37063,23 +37063,23 @@ static void ShowExampleMenuFile()
     if (ImGui::BeginMenu("Disabled", false))
     {
         
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        (void) ((!!(
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        0
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
        )) || (_assert(
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        "0"
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-       ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",8854),0))
-# 8854 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+       ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",8854),0))
+# 8854 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                    ;
     }
     if (ImGui::MenuItem("Checked", 
-# 8856 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8856 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                   __null
-# 8856 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8856 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                       , true)) {}
     ImGui::Separator();
     if (ImGui::MenuItem("Quit", "Alt+F4")) {}
@@ -37128,29 +37128,29 @@ struct ExampleAppConsole
     static int Stricmp(const char* s1, const char* s2) { int d; while ((d = toupper(*s2) - toupper(*s1)) == 0 && *s1) { s1++; s2++; } return d; }
     static int Strnicmp(const char* s1, const char* s2, int n) { int d = 0; while (n > 0 && (d = toupper(*s2) - toupper(*s1)) == 0 && *s1) { s1++; s2++; n--; } return d; }
     static char* Strdup(const char* s) { 
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                   (void) ((!!(
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   s
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                   )) || (_assert(
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   "s"
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                                                                  ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",8903),0))
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                                                                  ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",8903),0))
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                               ; size_t len = strlen(s) + 1; void* buf = ImGui::MemAlloc(len); 
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                                                               (void) ((!!(
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                               buf
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                                                                                                                                               )) || (_assert(
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                               "buf"
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                                                                                                                                              ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",8903),0))
-# 8903 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                                                                                                                                              ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",8903),0))
+# 8903 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                                                                             ; return (char*)memcpy(buf, (const void*)s, len); }
     static void Strtrim(char* s) { char* str_end = s + strlen(s); while (str_end > s && str_end[-1] == ' ') str_end--; *str_end = 0; }
 
@@ -37167,28 +37167,28 @@ struct ExampleAppConsole
         char buf[1024];
         va_list args;
         
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        __builtin_va_start(
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        args
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        ,
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        fmt
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        )
-# 8918 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8918 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                           ;
         vsnprintf(buf, ((int)(sizeof(buf) / sizeof(*(buf)))), fmt, args);
         buf[((int)(sizeof(buf) / sizeof(*(buf))))-1] = 0;
         
-# 8921 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8921 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        __builtin_va_end(
-# 8921 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8921 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        args
-# 8921 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 8921 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        )
-# 8921 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 8921 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                    ;
         Items.push_back(Strdup(buf));
     }
@@ -37256,7 +37256,7 @@ struct ExampleAppConsole
                 if (ImGui::Selectable("Clear")) ClearLog();
                 ImGui::EndPopup();
             }
-# 9013 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9013 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             ImGui::PushStyleVar(ImGuiStyleVar_ItemSpacing, ImVec2(4, 1));
             if (copy_to_clipboard)
                 ImGui::LogToClipboard();
@@ -37468,7 +37468,7 @@ static void ShowExampleAppConsole(bool* p_open)
     static ExampleAppConsole console;
     console.Draw("Example: Console", p_open);
 }
-# 9233 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9233 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 struct ExampleAppLog
 {
     ImGuiTextBuffer Buf;
@@ -37494,27 +37494,27 @@ struct ExampleAppLog
         int old_size = Buf.size();
         va_list args;
         
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        __builtin_va_start(
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        args
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        ,
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        fmt
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        )
-# 9257 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9257 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                           ;
         Buf.appendfv(fmt, args);
         
-# 9259 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9259 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        __builtin_va_end(
-# 9259 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9259 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
        args
-# 9259 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9259 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
        )
-# 9259 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9259 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                    ;
         for (int new_size = Buf.size(); old_size < new_size; old_size++)
             if (Buf[old_size] == '\n')
@@ -37522,9 +37522,9 @@ struct ExampleAppLog
     }
 
     void Draw(const char* title, bool* p_open = 
-# 9265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                   __null
-# 9265 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9265 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                       )
     {
         if (!ImGui::Begin(title, p_open))
@@ -37578,7 +37578,7 @@ struct ExampleAppLog
             }
             else
             {
-# 9331 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9331 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                 ImGuiListClipper clipper;
                 clipper.Begin(LineOffsets.Size);
                 while (clipper.Step())
@@ -37700,14 +37700,14 @@ static void ShowExampleAppLayout(bool* p_open)
     }
     ImGui::End();
 }
-# 9462 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9462 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 struct ExampleAppPropertyEditor
 {
     ImGuiTextFilter Filter;
     ExampleTreeNode* SelectedNode = 
-# 9465 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9465 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                       __null
-# 9465 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9465 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                           ;
     bool UseClipper = false;
 
@@ -37725,7 +37725,7 @@ struct ExampleAppPropertyEditor
             ImGui::SameLine();
             ImGui::Text("(%d root nodes)", root_node->Childs.Size);
             ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 9481 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9481 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                            );
             ImGui::SetNextItemShortcut(ImGuiMod_Ctrl | ImGuiKey_F, ImGuiInputFlags_Tooltip);
             if (ImGui::InputTextWithHint("##Filter", "incl,-excl", Filter.InputBuf, ((int)(sizeof(Filter.InputBuf) / sizeof(*(Filter.InputBuf)))), ImGuiInputTextFlags_EscapeClearsAll))
@@ -37777,17 +37777,17 @@ struct ExampleAppPropertyEditor
                         case ImGuiDataType_Bool:
                         {
                             
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                            (void) ((!!(
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                            field_desc.DataCount == 1
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
                            )) || (_assert(
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                            "field_desc.DataCount == 1"
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
-                           ,"C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp",9531),0))
-# 9531 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3
+                           ,"E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp",9531),0))
+# 9531 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                ;
                             ImGui::Checkbox("##Editor", (bool*)field_ptr);
                             break;
@@ -37795,14 +37795,14 @@ struct ExampleAppPropertyEditor
                         case ImGuiDataType_S32:
                         {
                             int v_min = 
-# 9537 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9537 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                        (-0x7fffffff - 1)
-# 9537 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9537 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                               , v_max = 0x7fffffff
-# 9537 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9537 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                ;
                             ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 9538 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9538 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                            );
                             ImGui::DragScalarN("##Editor", field_desc.DataType, field_ptr, field_desc.DataCount, 1.0f, &v_min, &v_max);
                             break;
@@ -37811,7 +37811,7 @@ struct ExampleAppPropertyEditor
                         {
                             float v_min = 0.0f, v_max = 1.0f;
                             ImGui::SetNextItemWidth(-1.17549435082228750796873653722224568e-38F
-# 9545 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9545 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                            );
                             ImGui::SliderScalarN("##Editor", field_desc.DataType, field_ptr, field_desc.DataCount, &v_min, &v_max);
                             break;
@@ -37838,9 +37838,9 @@ struct ExampleAppPropertyEditor
     inline bool IsNodePassingFilter(ExampleTreeNode* node)
     {
         return node->Parent->Parent != 
-# 9570 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9570 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                       __null 
-# 9570 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9570 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                            || Filter.PassFilter(node->Name);
     }
 
@@ -37857,19 +37857,19 @@ struct ExampleAppPropertyEditor
                 ImGui::TreePop();
             }
     }
-# 9597 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9597 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     void DrawClippedTree(ExampleTreeNode* root_node)
     {
         ExampleTreeNode* node = root_node->Childs[0];
         ImGuiListClipper clipper;
         clipper.Begin(0x7fffffff
-# 9601 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9601 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                             );
         while (clipper.Step())
             while (clipper.UserIndex < clipper.DisplayEnd && node != 
-# 9603 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9603 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                     __null
-# 9603 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9603 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                         )
                 node = DrawClippedTreeNodeAndAdvanceToNext(&clipper, node);
 
@@ -37878,9 +37878,9 @@ struct ExampleAppPropertyEditor
 
 
         while (node != 
-# 9610 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9610 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                       __null
-# 9610 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9610 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                           )
             node = DrawClippedTreeNodeAndAdvanceToNext(&clipper, node);
 
@@ -37912,26 +37912,26 @@ struct ExampleAppPropertyEditor
 
 
         while (node != 
-# 9640 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9640 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                       __null
-# 9640 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9640 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                           )
         {
             if (node->IndexInParent + 1 < node->Parent->Childs.Size)
                 return node->Parent->Childs[node->IndexInParent + 1];
             node = node->Parent;
             if (node->Parent == 
-# 9645 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9645 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                __null
-# 9645 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9645 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                    )
                 break;
             ImGui::TreePop();
         }
         return 
-# 9649 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9649 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
               __null
-# 9649 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9649 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                   ;
     }
 
@@ -37979,9 +37979,9 @@ static void ShowExampleAppPropertyEditor(bool* p_open, ImGuiDemoWindowData* demo
     do { ImGui::DemoMarker("imgui_demo.cpp", 9693, "Examples/Property Editor"); } while (0);
     static ExampleAppPropertyEditor property_editor;
     if (demo_data->DemoTree == 
-# 9695 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9695 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                               __null
-# 9695 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9695 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                   )
         demo_data->DemoTree = ExampleTree_CreateDemoTree();
     property_editor.Draw(demo_data->DemoTree);
@@ -38130,34 +38130,34 @@ static void ShowExampleAppConstrainedResize(bool* p_open)
     float fixed_step = 100.0f;
     if (type == 0) ImGui::SetNextWindowSizeConstraints(ImVec2(100, 100), ImVec2(500, 500));
     if (type == 1) ImGui::SetNextWindowSizeConstraints(ImVec2(100, 100), ImVec2(3.40282346638528859811704183484516925e+38F
-# 9842 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9842 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       , 3.40282346638528859811704183484516925e+38F
-# 9842 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9842 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                ));
     if (type == 2) ImGui::SetNextWindowSizeConstraints(ImVec2(-1, 0), ImVec2(-1, 3.40282346638528859811704183484516925e+38F
-# 9843 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9843 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                           ));
     if (type == 3) ImGui::SetNextWindowSizeConstraints(ImVec2(0, -1), ImVec2(3.40282346638528859811704183484516925e+38F
-# 9844 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9844 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       , -1));
     if (type == 4) ImGui::SetNextWindowSizeConstraints(ImVec2(400, -1), ImVec2(500, -1));
     if (type == 5) ImGui::SetNextWindowSizeConstraints(ImVec2(-1, 400), ImVec2(-1, 3.40282346638528859811704183484516925e+38F
-# 9846 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9846 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                           ));
     if (type == 6) ImGui::SetNextWindowSizeConstraints(ImVec2(0, 0), ImVec2(3.40282346638528859811704183484516925e+38F
-# 9847 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9847 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       , 3.40282346638528859811704183484516925e+38F
-# 9847 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9847 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                ), CustomConstraints::AspectRatio, (void*)&aspect_ratio);
     if (type == 7) ImGui::SetNextWindowSizeConstraints(ImVec2(0, 0), ImVec2(3.40282346638528859811704183484516925e+38F
-# 9848 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9848 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       , 3.40282346638528859811704183484516925e+38F
-# 9848 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9848 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                ), CustomConstraints::Square);
     if (type == 8) ImGui::SetNextWindowSizeConstraints(ImVec2(0, 0), ImVec2(3.40282346638528859811704183484516925e+38F
-# 9849 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9849 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                       , 3.40282346638528859811704183484516925e+38F
-# 9849 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9849 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                                                ), CustomConstraints::Step, (void*)&fixed_step);
 
 
@@ -38242,34 +38242,34 @@ static void ShowExampleAppSimpleOverlay(bool* p_open)
         if (ImGui::BeginPopupContextWindow())
         {
             if (ImGui::MenuItem("Custom", 
-# 9932 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9932 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9932 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9932 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == -1)) location = -1;
             if (ImGui::MenuItem("Center", 
-# 9933 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9933 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9933 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9933 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == -2)) location = -2;
             if (ImGui::MenuItem("Top-left", 
-# 9934 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9934 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9934 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9934 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == 0)) location = 0;
             if (ImGui::MenuItem("Top-right", 
-# 9935 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9935 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9935 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9935 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == 1)) location = 1;
             if (ImGui::MenuItem("Bottom-left", 
-# 9936 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9936 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9936 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9936 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == 2)) location = 2;
             if (ImGui::MenuItem("Bottom-right", 
-# 9937 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 9937 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 9937 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9937 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , location == 3)) location = 3;
             if (p_open && ImGui::MenuItem("Close")) *p_open = false;
             ImGui::EndPopup();
@@ -38314,7 +38314,7 @@ static void ShowExampleAppFullscreen(bool* p_open)
     }
     ImGui::End();
 }
-# 9989 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 9989 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
 static void ShowExampleAppWindowTitles(bool*)
 {
     const ImGuiViewport* viewport = ImGui::GetMainViewport();
@@ -38515,7 +38515,7 @@ static void ShowExampleAppCustomRendering(bool* p_open)
             ImGui::Checkbox("Enable grid", &opt_enable_grid);
             ImGui::Checkbox("Enable context menu", &opt_enable_context_menu);
             ImGui::Text("Mouse Left: drag to add lines,\nMouse Right: drag to scroll, click for context menu.");
-# 10202 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10202 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
             ImVec2 canvas_p0 = ImGui::GetCursorScreenPos();
             ImVec2 canvas_sz = ImGui::GetContentRegionAvail();
             if (canvas_sz.x < 50.0f) canvas_sz.x = 50.0f;
@@ -38568,14 +38568,14 @@ static void ShowExampleAppCustomRendering(bool* p_open)
                     points.resize(points.size() - 2);
                 adding_line = false;
                 if (ImGui::MenuItem("Remove one", 
-# 10253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                  __null
-# 10253 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10253 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                      , false, points.Size > 0)) { points.resize(points.size() - 2); }
                 if (ImGui::MenuItem("Remove all", 
-# 10254 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10254 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                  __null
-# 10254 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10254 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                      , false, points.Size > 0)) { points.clear(); }
                 ImGui::EndPopup();
             }
@@ -38692,9 +38692,9 @@ struct ExampleAppDocuments
     ImVector<MyDocument> Documents;
     ImVector<MyDocument*> CloseQueue;
     MyDocument* RenamingDoc = 
-# 10369 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10369 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                          __null
-# 10369 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10369 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                              ;
     bool RenamingStarted = false;
 
@@ -38764,7 +38764,7 @@ struct ExampleAppDocuments
             CloseQueue.push_back(doc);
         ImGui::EndPopup();
     }
-# 10447 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10447 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     void NotifyOfDocumentsClosedElsewhere()
     {
         for (MyDocument& doc : Documents)
@@ -38809,9 +38809,9 @@ void ShowExampleAppDocuments(bool* p_open)
                 ImGui::EndMenu();
             }
             if (ImGui::MenuItem("Close All Documents", 
-# 10490 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10490 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                       __null
-# 10490 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10490 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                           , false, open_count > 0))
                 for (MyDocument& doc : app.Documents)
                     app.CloseQueue.push_back(&doc);
@@ -38836,7 +38836,7 @@ void ShowExampleAppDocuments(bool* p_open)
     }
 
     ImGui::Separator();
-# 10526 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10526 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
     {
         ImGuiTabBarFlags tab_bar_flags = (opt_fitting_flags) | (opt_reorderable ? ImGuiTabBarFlags_Reorderable : 0);
         tab_bar_flags |= ImGuiTabBarFlags_DrawSelectedOverline;
@@ -38882,9 +38882,9 @@ void ShowExampleAppDocuments(bool* p_open)
 
 
     if (app.RenamingDoc != 
-# 10570 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10570 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                           __null
-# 10570 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10570 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                               )
     {
         if (app.RenamingStarted)
@@ -38896,9 +38896,9 @@ void ShowExampleAppDocuments(bool* p_open)
             {
                 ImGui::CloseCurrentPopup();
                 app.RenamingDoc = 
-# 10580 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10580 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                  __null
-# 10580 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10580 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                      ;
             }
             if (app.RenamingStarted)
@@ -38908,9 +38908,9 @@ void ShowExampleAppDocuments(bool* p_open)
         else
         {
             app.RenamingDoc = 
-# 10588 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10588 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                              __null
-# 10588 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10588 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                  ;
         }
         app.RenamingStarted = false;
@@ -38936,15 +38936,15 @@ void ShowExampleAppDocuments(bool* p_open)
             if (!ImGui::IsPopupOpen("Save?"))
                 ImGui::OpenPopup("Save?");
             if (ImGui::BeginPopupModal("Save?", 
-# 10612 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10612 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                __null
-# 10612 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10612 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                    , ImGuiWindowFlags_AlwaysAutoResize))
             {
                 ImGui::Text("Save change to the following items?");
                 float item_height = ImGui::GetTextLineHeightWithSpacing();
                 if (ImGui::BeginChild(ImGui::GetID("frame"), ImVec2(-1.17549435082228750796873653722224568e-38F
-# 10616 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10616 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                            , 6.25f * item_height), ImGuiChildFlags_FrameStyle))
                     for (MyDocument* doc : app.CloseQueue)
                         if (doc->Dirty)
@@ -39006,9 +39006,9 @@ struct ExampleAsset
         if (items_count > 1)
             qsort(items, (size_t)items_count, sizeof(items[0]), ExampleAsset::CompareWithSortSpecs);
         s_current_sort_specs = 
-# 10676 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10676 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                               __null
-# 10676 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10676 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                   ;
     }
 
@@ -39034,9 +39034,9 @@ struct ExampleAsset
     }
 };
 const ImGuiTableSortSpecs* ExampleAsset::s_current_sort_specs = 
-# 10700 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10700 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                __null
-# 10700 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10700 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                    ;
 
 struct ExampleAssetsBrowser
@@ -39132,13 +39132,13 @@ struct ExampleAssetsBrowser
                     ClearItems();
                 ImGui::Separator();
                 if (ImGui::MenuItem("Close", 
-# 10794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                             __null
-# 10794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                 , false, p_open != 
-# 10794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                                    __null
-# 10794 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10794 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                        ))
                     *p_open = false;
                 ImGui::EndMenu();
@@ -39291,16 +39291,16 @@ struct ExampleAssetsBrowser
 
 
                             if (ImGui::GetDragDropPayload() == 
-# 10945 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10945 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                                               __null
-# 10945 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10945 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                                                   )
                             {
                                 ImVector<ImGuiID> payload_items;
                                 void* it = 
-# 10948 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
+# 10948 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp" 3 4
                                           __null
-# 10948 "C:/Users/angel/Desktop/Kai's Work/particlesimulator/vendor/LZ/vendor/imgui/imgui_demo.cpp"
+# 10948 "E:/work/particleSimulation/vendor/LZ/vendor/imgui/imgui_demo.cpp"
                                               ;
                                 ImGuiID id = 0;
                                 if (!item_is_selected)
